@@ -45,6 +45,8 @@ Dann http://127.0.0.1:8000 öffnen. Änderungen in `docs/` oder `grenzgaenger/` 
 2. In GitHub: **Settings → Pages → Build and deployment → Source: «GitHub Actions»**.
 3. Bei jedem Push baut `.github/workflows/pages.yml` die Seite (inkl. Datencheck) und veröffentlicht sie.
    Enthalten die Daten Fehler, bricht der Build ab und die alte Version bleibt online.
+4. Pull Requests durchlaufen dieselben Prüfungen (Datencheck, Build, Suchtest), werden aber nicht veröffentlicht.
+   So zeigt sich ein Fehler schon im PR und nicht erst nach dem Zusammenführen.
 
 Die Website läuft unter der eigenen Domain **https://ki-grenzgänger.ch/** (technisch `xn--ki-grenzgnger-jfb.ch`;
 so steht sie auch in GitHub unter **Settings → Pages → Custom domain**). Der Workflow setzt zwei Adressen:

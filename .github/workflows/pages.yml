@@ -1,10 +1,12 @@
 # Baut die statische Website bei jedem Push auf main und veröffentlicht sie auf GitHub Pages.
+# Pull Requests werden nur geprüft (Datencheck, Build, Suchtest), aber nicht veröffentlicht.
 # Einmalig in GitHub einstellen: Settings → Pages → Source: «GitHub Actions».
 name: Website veröffentlichen
 
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -13,7 +15,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  # Pull Requests in eigener Gruppe: Ein PR-Check bricht nie eine laufende Veröffentlichung ab.
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'pages' }}
   cancel-in-progress: true
 
 jobs:
@@ -26,7 +29,11 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4  # für den Suchtest (tests/suchtest.js); ohne Node würde er übersprungen
+        with:
+          node-version: "22"
       - id: pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
       - name: Daten prüfen und Website bauen
         run: python build.py
@@ -39,11 +46,13 @@ jobs:
           # nur der Wert von content="…") unter Settings → Secrets and variables → Actions → Variables eintragen.
           GRENZGAENGER_GOOGLE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           GRENZGAENGER_BING_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
-      - uses: actions/upload-pages-artifact@v3
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:
