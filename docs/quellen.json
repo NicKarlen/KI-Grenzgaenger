@@ -1,6 +1,6 @@
 {
  "meta": {
-  "stand": "2026-11-30",
+  "stand": "2026-12-22",
   "hinweis": "Zentrales Quellenverzeichnis für Szenario-Karten und Wissensseiten. status: geprueft = am Stand-Datum aufgerufen und gelesen; index = nur im Suchindex gesehen; js = Adresse korrekt, Inhalt lädt nur mit JavaScript.",
   "typen": {
    "behoerde": "Behörde",
@@ -138,7 +138,7 @@
    "datum": "2024-02",
    "typ": "behoerde",
    "status": "geprueft",
-   "url": "https://www.bj.admin.ch/dam/bj/de/data/staat/datenschutz/faq-dsr.pdf.download.pdf/faq-dsr-d.pdf"
+   "url": "https://www.bj.admin.ch/dam/de/sd-web/c5C2op-xg4WY/faq-dsr.pdf"
   },
   "Q18": {
    "titel": "FAQ Datenschutz: Aufzeichnung von Telefongesprächen",
@@ -485,12 +485,12 @@
    "url": "https://treuhandsuisse.rokka.io/dynamic/noop/b9744c815acec3c5c8eb326b3e1a335195fb4a7b/interview-cyril-berger-ki-und-recht.pdf"
   },
   "Q71": {
-   "titel": "Visible 7/2023: Medizinprodukte-Software und KI",
+   "titel": "Merkblatt Medizinprodukte-Software (BW630_30_007, Version 3.0)",
    "herausgeber": "Swissmedic",
-   "datum": "2023",
+   "datum": "2024-04-10",
    "typ": "behoerde",
    "status": "geprueft",
-   "url": "https://www.swissmedic.ch/swissmedic/de/home/ueber-uns/publikationen/visible/visible-single-page.spa.v7.app/de/nachgeforscht.html"
+   "url": "https://www.swissmedic.ch/dam/jcr:46e19c6e-2dca-4bbe-b179-4f2934777fc1/bw630-30-007d-mb-medizinprodukte-software_de.90e6b70679549cdbb30b3f91b7988b41.pdf"
   },
   "Q72": {
    "titel": "Kontakt EDÖB: Hotline, Formulare, Meldeportal für Datenpannen",
@@ -661,12 +661,12 @@
    "url": "https://www.srf.ch/news/dialog/betrugsmasche-so-schuetzen-sie-sich-vor-ki-stimmklonen"
   },
   "Q93": {
-   "titel": "Schweizerisches Zivilgesetzbuch (ZGB), SR 210",
+   "titel": "Schweizerisches Zivilgesetzbuch (ZGB), SR 210, amtliche PDF-Fassung",
    "herausgeber": "Fedlex (Bundeskanzlei)",
-   "datum": "laufend",
+   "datum": "2026-07-01",
    "typ": "gesetz",
-   "status": "js",
-   "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de"
+   "status": "geprueft",
+   "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20260701/de/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20260701-de-pdf-a.pdf"
   },
   "Q94": {
    "titel": "Bankengesetz (BankG), SR 952.0, amtliche PDF-Fassung",
@@ -707,6 +707,262 @@
    "typ": "gesetz",
    "status": "geprueft",
    "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20240101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20240101-de-pdf-a-1.pdf"
+  },
+  "Q99": {
+   "titel": "EU-Verbot von KI-Apps für intime Bilder gilt",
+   "herausgeber": "EU-Kommission",
+   "datum": "2026-12-02",
+   "typ": "eu",
+   "status": "geprueft",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+  },
+  "Q100": {
+   "titel": "Digital Omnibus (DSGVO, Daten, Cookies): Stand des Verfahrens 2025/0360(COD)",
+   "herausgeber": "Europäisches Parlament",
+   "datum": "2026-12-13",
+   "typ": "eu",
+   "status": "geprueft",
+   "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package"
+  },
+  "Q101": {
+   "titel": "KI-Konvention des Europarats: Unterzeichnungen und Ratifikationen",
+   "herausgeber": "Vertragsdatenbank der niederländischen Regierung",
+   "datum": "laufend",
+   "typ": "eu",
+   "status": "geprueft",
+   "url": "https://treatydatabase.overheid.nl/en/Treaty/Details/013947_p.html"
+  },
+  "Q102": {
+   "titel": "EU-US-Datenrahmen: Behörden sehen trotz hängiger Verfahren keinen Handlungsbedarf",
+   "herausgeber": "IAPP",
+   "datum": "2026-11-19",
+   "typ": "fachpublikation",
+   "status": "geprueft",
+   "url": "https://iapp.org/news/a/eu-us-officials-unmoved-by-litigation-potentially-impacting-data-privacy-framework"
+  },
+  "Q103": {
+   "titel": "Urteil C-203/22 Dun & Bradstreet Austria (Medienmitteilung 22/25)",
+   "herausgeber": "Gerichtshof der EU",
+   "datum": "2025-02-27",
+   "typ": "eu",
+   "status": "geprueft",
+   "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-02/cp250022en.pdf"
+  },
+  "Q104": {
+   "titel": "Data Act erklärt (Cloud-Wechsel)",
+   "herausgeber": "EU-Kommission",
+   "datum": "laufend",
+   "typ": "eu",
+   "status": "geprueft",
+   "url": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
+  },
+  "Q105": {
+   "titel": "Connected apps in ChatGPT",
+   "herausgeber": "OpenAI",
+   "datum": "2026-12",
+   "typ": "anbieter",
+   "status": "geprueft",
+   "url": "https://help.openai.com/en/articles/11487775"
+  },
+  "Q106": {
+   "titel": "Admin controls, security, and compliance for plugins and apps",
+   "herausgeber": "OpenAI",
+   "datum": "2026-12",
+   "typ": "anbieter",
+   "status": "geprueft",
+   "url": "https://help.openai.com/en/articles/11509118"
+  },
+  "Q107": {
+   "titel": "Use Google Workspace connectors",
+   "herausgeber": "Anthropic",
+   "datum": "2026-12",
+   "typ": "anbieter",
+   "status": "geprueft",
+   "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+  },
+  "Q108": {
+   "titel": "KI-Beschwerde scheitert vor Bundesgericht im Prämienstreit mit der CSS",
+   "herausgeber": "blue News",
+   "datum": "2026-07-20",
+   "typ": "medien",
+   "status": "geprueft",
+   "url": "https://www.bluewin.ch/de/news/schweiz/mann-will-sich-mit-ki-beschwerde-gegen-krankenkasse-wehren-und-scheitert-jaemmerlich-li.3532268"
+  },
+  "Q109": {
+   "titel": "Kostenfalle KI: Wie Anträge die Justiz lähmen",
+   "herausgeber": "SRF",
+   "datum": "2026-05-28",
+   "typ": "medien",
+   "status": "geprueft",
+   "url": "https://www.srf.ch/news/schweiz/kuenstliche-intelligenz-kostenfalle-ki-wie-antraege-die-justiz-laehmen"
+  },
+  "Q110": {
+   "titel": "Wie vertrauenswürdig sind KI-Empfehlungen beim Einkauf?",
+   "herausgeber": "SRF / SWI swissinfo.ch",
+   "datum": "2026-07-04",
+   "typ": "medien",
+   "status": "geprueft",
+   "url": "https://www.srf.ch/news/dialog/kuenstliche-intelligenz-wie-vertrauenswuerdig-sind-ki-empfehlungen-beim-einkauf"
+  },
+  "Q111": {
+   "titel": "FAQ Arbeitszeugnis",
+   "herausgeber": "SECO",
+   "datum": "o. D.",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.seco.admin.ch/de/faq-arbeitszeugnis"
+  },
+  "Q112": {
+   "titel": "Generative AI and Unemployment (Arbeitspapier)",
+   "herausgeber": "KOF ETH Zürich / Universität Zürich",
+   "datum": "2026-12-11",
+   "typ": "studie",
+   "status": "geprueft",
+   "url": "https://jklaeui.github.io/download/DEKMS_genai_unemployment.pdf"
+  },
+  "Q113": {
+   "titel": "Schweizer KMUs bleiben in KI-Antworten oft unsichtbar",
+   "herausgeber": "Netzwoche",
+   "datum": "2026-09-29",
+   "typ": "medien",
+   "status": "geprueft",
+   "url": "https://www.netzwoche.ch/news/2026-09-29/schweizer-kmus-bleiben-in-ki-antworten-oft-unsichtbar"
+  },
+  "Q114": {
+   "titel": "CEO-Betrug über Microsoft Teams (Wochenrückblick 50/2026)",
+   "herausgeber": "BACS",
+   "datum": "2026-12-15",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.bacs.admin.ch/de/26w50-de"
+  },
+  "Q115": {
+   "titel": "Wenn die Firmenwebseite zur Informationsquelle für Betrüger wird (Woche 47)",
+   "herausgeber": "BACS",
+   "datum": "2026-11-24",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.bacs.admin.ch/de/26w47-de"
+  },
+  "Q116": {
+   "titel": "Interpellation 26.4333 zu KI-Agenten, Antwort des Bundesrats",
+   "herausgeber": "Bundesrat / Parlament",
+   "datum": "2026-11-18",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264333"
+  },
+  "Q117": {
+   "titel": "Verfügung gegen Add Conti GmbH: Werbung ohne gültige Einwilligung",
+   "herausgeber": "EDÖB",
+   "datum": "2026-10-22",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.edoeb.admin.ch/de/edoeb-verbietet-add-conti-gmbh-die-datenbearbeitung-zu-werbezwecken-und-ordnet-umfassende-loeschung-an"
+  },
+  "Q118": {
+   "titel": "Verfügung gegen Wirtschaftsauskunftei (nicht rechtskräftig)",
+   "herausgeber": "EDÖB",
+   "datum": "2026-10-29",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.edoeb.admin.ch/de/edoeb-verfuegt-massnahmen-gegen-wirtschaftsauskunftei"
+  },
+  "Q119": {
+   "titel": "Empfehlungen der FMH zu grossen Sprachmodellen",
+   "herausgeber": "FMH",
+   "datum": "2025-08-14",
+   "typ": "verband",
+   "status": "geprueft",
+   "url": "https://www.fmh.ch/themen/ehealth/trends-neue-technologien/generative-ki/empfehlungen-der-fmh.cfm"
+  },
+  "Q120": {
+   "titel": "Wegleitung für den Umgang mit künstlicher Intelligenz",
+   "herausgeber": "Schweizerischer Anwaltsverband (SAV)",
+   "datum": "2024",
+   "typ": "verband",
+   "status": "geprueft",
+   "url": "https://www.sav-fsa.ch/documents/672183/2025869/SAV_KI+Guidelines+2024.pdf/68d5eab4-c2ad-50bd-506f-7ba6af15a839?t=1726488889628"
+  },
+  "Q121": {
+   "titel": "Rechtlicher Leitfaden, Kap. 6.7: KI in der Medizin",
+   "herausgeber": "SAMW / FMH",
+   "datum": "2026-12-17",
+   "typ": "verband",
+   "status": "geprueft",
+   "url": "https://leitfaden.samw.fmh.ch/rechtlicher-leitfaden/6-forschung-und-register/67-ki-in-der-medizin-arzt.pdf"
+  },
+  "Q122": {
+   "titel": "Cybersicherheitsgesetz: Auftrag des Bundesrats",
+   "herausgeber": "BACS",
+   "datum": "2026-09-25",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.bacs.admin.ch/de/26-cybersicherheitsgesetz-de"
+  },
+  "Q123": {
+   "titel": "Vernehmlassung zur Änderung des Datenschutzgesetzes (Schengen)",
+   "herausgeber": "Bundesamt für Justiz",
+   "datum": "2026-12-11",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.bj.admin.ch/de/newnsb/8FPsG5rqN371"
+  },
+  "Q124": {
+   "titel": "Leitfaden Wahlen und Abstimmungen, neu mit KI (Medienmitteilung)",
+   "herausgeber": "EDÖB / privatim",
+   "datum": "2026-12-21",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.edoeb.admin.ch/de/newnsb/3oLj6tiON-Eh"
+  },
+  "Q125": {
+   "titel": "KI-Agenten verändern die Cyberbedrohungslage",
+   "herausgeber": "BACS",
+   "datum": "2026-12-16",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.bacs.admin.ch/de/26-ki-agenten-2-de"
+  },
+  "Q126": {
+   "titel": "KMU Cybersicherheit 2026 (507 KMU)",
+   "herausgeber": "Mobiliar / digitalswitzerland u. a.",
+   "datum": "2026-10-22",
+   "typ": "studie",
+   "status": "geprueft",
+   "url": "https://www.mobiliar.ch/ueber-uns/medien/medienmitteilung/kmu-cybersicherheit-2026-cyberkriminalitaet-wird-zum-geschaeftsrisiko-fuer-schweizer-kmu"
+  },
+  "Q127": {
+   "titel": "Device-Code-Phishing: Wenn bekannte Absender zur Falle werden (Woche 48)",
+   "herausgeber": "BACS",
+   "datum": "2026-12-01",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.bacs.admin.ch/de/26w48-de"
+  },
+  "Q128": {
+   "titel": "KI-Fakeshops und Paket-Phishing (Woche 45)",
+   "herausgeber": "BACS",
+   "datum": "2026-11-10",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://www.bacs.admin.ch/de/26w45-de"
+  },
+  "Q129": {
+   "titel": "Angebliche Bestätigungen von Tischreservationen führen zu Kreditkarten-Phishing",
+   "herausgeber": "Cybercrimepolice.ch (Kantonspolizei Zürich)",
+   "datum": "2026-12-17",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://cybercrimepolice.ch/de/faelle/angebliche-bestaetigung-von-tischreservationen-fuehren-zu-kreditkarten-phishing"
+  },
+  "Q130": {
+   "titel": "Gefälschte Claude-Mail meldet fehlgeschlagene Abozahlung",
+   "herausgeber": "Cybercrimepolice.ch (Kantonspolizei Zürich)",
+   "datum": "2026-11-25",
+   "typ": "behoerde",
+   "status": "geprueft",
+   "url": "https://cybercrimepolice.ch/de/faelle/gefaelschte-claude-mail-meldet-fehlgeschlagene-abozahlung"
   }
  }
 }

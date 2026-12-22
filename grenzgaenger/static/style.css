@@ -873,7 +873,8 @@ a.opt:hover { color: var(--navy); border-color: var(--blau); }
   .branchen-raster li:nth-child(3) { border-top-width: 1px; border-top-color: var(--linie); }
   .kacheln { grid-template-columns: 1fr 1fr; }
   .vz-kopf { grid-template-columns: 1fr; gap: 1.25rem; }
-  .vz-body { grid-template-columns: 1fr; }
+  .vz-body { grid-template-columns: minmax(0, 1fr); }
+  .vz-res-r { flex-wrap: wrap; }
   .vz-side { position: static; max-height: none; overflow: visible; padding: 0; }
   .vz-filter summary { cursor: pointer; }
   .vz-legende, .vz-head { display: none; }

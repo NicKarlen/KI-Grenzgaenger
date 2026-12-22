@@ -1,11 +1,11 @@
 {
  "meta": {
   "titel": "KI-Grenzgänger: Szenario-Karten «Darf ich das?»",
-  "stand": "2026-11-30",
+  "stand": "2026-12-22",
   "lizenz": "CC BY 4.0 (Texte); Quellen gehören den jeweiligen Herausgebern",
-  "hinweis": "Redaktionelle Einschätzung, keine Rechtsberatung. Alle Quellen am 30.11.2026 aufgerufen.",
+  "hinweis": "Redaktionelle Einschätzung, keine Rechtsberatung. Alle Quellen-Links am 22.12.2026 geprüft (Erreichbarkeit).",
   "filterlogik": "Eine Karte erscheint bei einem Branchenfilter, wenn ihre Branchenliste die gewählte Branche ODER 'alle' enthält. Bei Datenklassen gilt: Karte erscheint, wenn mindestens eine gewählte Klasse vorkommt (ODER). Verschiedene Filtertypen werden mit UND kombiniert.",
-  "naechste_pruefung": "2027-01-15",
+  "naechste_pruefung": "2027-02-02",
   "top": [
    "A1",
    "A2",
@@ -248,11 +248,12 @@
    "kategorie": "daten_tools",
    "ampel": "rot",
    "kurz": "Nur mit einer Lösung, die besonders schützenswerte Daten und das Berufsgeheimnis abdeckt, sonst nein.",
-   "warum": "Gesundheitsdaten sind besonders schützenswert. Für Gesundheitsberufe gilt zusätzlich das strafrechtliche Berufsgeheimnis. Offenbarung ist nur mit Einwilligung oder Bewilligung straflos.",
+   "warum": "Gesundheitsdaten sind besonders schützenswert. Für Gesundheitsberufe gilt zusätzlich das strafrechtliche Berufsgeheimnis. Offenbarung ist nur mit Einwilligung oder Bewilligung straflos. Der Ärzteverband FMH empfiehlt lokal gehostete oder kontrollierte Modelle und verlangt eine Dokumentation.",
    "so_gehts": [
     "Anbieter mit Berufsgeheimnis-Zusatz, eigene Infrastruktur oder verschlüsselte Schweizer Cloud wählen",
     "Ausdrückliche Einwilligung der Patientin einholen, wo nötig",
-    "Wenn möglich anonymisieren"
+    "Wenn möglich anonymisieren",
+    "Einsatz der KI dokumentieren"
    ],
    "finger_weg": [
     "Gratis- und Standard-Chatbots für Patientendaten"
@@ -271,7 +272,8 @@
     "Q40",
     "Q39",
     "Q62",
-    "Q63"
+    "Q63",
+    "Q119"
    ],
    "datenklassen": [
     "besonders_schuetzenswert",
@@ -305,12 +307,13 @@
    "kategorie": "daten_tools",
    "ampel": "gelb",
    "kurz": "Möglich, aber nur mit Verschwiegenheitszusage, geeignetem Anbieter oder eigener Infrastruktur.",
-   "warum": "Cloud-Anbieter gelten laut BFH-Studie mehrheitlich als Hilfspersonen, wenn sie unter Leitung und Aufsicht der Kanzlei arbeiten; vertraglich sind sie zur Verschwiegenheit zu verpflichten. Laut VISCHER bietet derzeit kein grosser Anbieter eine befriedigende Lösung für Berufsgeheimnis und menschliches Abuse Monitoring zugleich (Stand Juli 2026). Die BFH-Studie empfiehlt eigenen Server oder verschlüsselte Schweizer IaaS.",
+   "warum": "Cloud-Anbieter gelten laut BFH-Studie mehrheitlich als Hilfspersonen, wenn sie unter Leitung und Aufsicht der Kanzlei arbeiten; vertraglich sind sie zur Verschwiegenheit zu verpflichten. Laut VISCHER bietet derzeit kein grosser Anbieter eine befriedigende Lösung für Berufsgeheimnis und menschliches Abuse Monitoring zugleich (Stand Juli 2026). Die BFH-Studie empfiehlt eigenen Server oder verschlüsselte Schweizer IaaS. Der Anwaltsverband SAV rät Kanzleien, den Einsatz von KI in einer internen Weisung zu regeln.",
    "so_gehts": [
     "Vertraglich verpflichtende Geheimhaltung",
     "Abuse Monitoring durch Menschen ausschliessen lassen",
     "Websuche deaktivieren",
-    "Einwilligung über die Vollmacht prüfen"
+    "Einwilligung über die Vollmacht prüfen",
+    "Interne KI-Weisung für die Kanzlei erlassen"
    ],
    "finger_weg": [
     "Standard-Konsumentenangebote",
@@ -330,7 +333,8 @@
     "Q39",
     "Q40",
     "Q63",
-    "Q62"
+    "Q62",
+    "Q120"
    ],
    "datenklassen": [
     "berufsgeheimnis",
@@ -674,7 +678,8 @@
     "Q37",
     "Q34",
     "Q25",
-    "Q62"
+    "Q62",
+    "Q77"
    ],
    "datenklassen": [
     "mitarbeitende",
@@ -807,7 +812,7 @@
    "kategorie": "personal",
    "ampel": "rot",
    "kurz": "Nein.",
-   "warum": "Der EU AI Act verbietet Emotionserkennung am Arbeitsplatz und in Bildungseinrichtungen, auch im Bewerbungsverfahren. Gegenüber Kunden ist sie nicht verboten, aber Betroffene müssen informiert werden. In der Schweiz ist die Auswertung von Stimme und Mimik ohne Wissen der Betroffenen mit dem Transparenzgebot kaum vereinbar; Gesprächsaufnahmen brauchen zudem die Einwilligung aller.",
+   "warum": "Der EU AI Act verbietet Emotionserkennung am Arbeitsplatz und in Bildungseinrichtungen, auch im Bewerbungsverfahren. Gegenüber Kunden ist sie nicht verboten, aber Betroffene müssen informiert werden. Ab 2.12.2027 gilt sie in der EU zudem als Hochrisiko-KI. Vom Verbot am Arbeitsplatz gibt es eine enge Ausnahme für medizinische Zwecke und Sicherheit. In der Schweiz ist die Auswertung von Stimme und Mimik ohne Wissen der Betroffenen mit dem Transparenzgebot kaum vereinbar; Gesprächsaufnahmen brauchen zudem die Einwilligung aller.",
    "so_gehts": [],
    "finger_weg": [
     "Stimmungsanalyse von Gesprächen",
@@ -816,7 +821,8 @@
    "recht": [],
    "quellen": [
     "Q34",
-    "Q37"
+    "Q37",
+    "Q77"
    ],
    "datenklassen": [
     "mitarbeitende",
@@ -934,6 +940,65 @@
    "weiter": "richtlinie"
   },
   {
+   "id": "A22",
+   "slug": "rechtsauskunft-von-ki",
+   "titel": "Darf ich mich bei Recht, Steuern oder Kündigungen auf die Antwort der KI verlassen?",
+   "kategorie": "organisation",
+   "ampel": "gelb",
+   "kurz": "Als Einstieg ja, als Grundlage für Fristen, Verträge oder Eingaben nur nach Prüfung an Gesetz, Behörde oder Fachperson.",
+   "warum": "KI-Antworten klingen sicher, auch wenn sie falsch sind oder deutsches statt Schweizer Recht wiedergeben. Ein Beispiel für eine leicht prüfbare Regel: Die gesetzliche Kündigungsfrist beträgt im ersten Dienstjahr einen Monat, vom zweiten bis und mit dem neunten zwei Monate, danach drei, je auf Monatsende (Art. 335c OR). Laut Medienberichten trat das Bundesgericht 2026 auf eine erkennbar von KI verfasste Beschwerde nicht ein, weil konkrete Argumente fehlten. Basler Gerichte berichten von immer mehr KI-Eingaben mit unpassenden Rügen; die Kosten tragen die Absender. Laut Stiftung für Konsumentenschutz haften KI-Anbieter gegenüber Konsumenten für falsche Antworten nach geltendem Recht in der Regel nicht.",
+   "so_gehts": [
+    "Nach Schweizer Recht fragen und den Gesetzesartikel verlangen",
+    "Den Artikel auf fedlex.admin.ch oder bei der Behörde nachlesen",
+    "Bei Fristen, Kündigung, Steuern oder Streit eine Fachperson fragen"
+   ],
+   "finger_weg": [
+    "Eine Kündigung oder Einsprache der KI ungeprüft verschicken",
+    "Namen und Details des Falls in eine Gratis-KI eingeben",
+    "Zitierte Urteile übernehmen, die Sie nicht selbst gefunden haben"
+   ],
+   "recht": [
+    {
+     "norm": "Art. 335c OR",
+     "quelle": "Q59d"
+    }
+   ],
+   "quellen": [
+    "Q59d",
+    "Q108",
+    "Q109",
+    "Q110"
+   ],
+   "datenklassen": [
+    "allgemein"
+   ],
+   "berater_klasse": "allgemein",
+   "branchen": [
+    "alle",
+    "treuhand",
+    "hr"
+   ],
+   "eu_relevant": false,
+   "kurz_einfach": "Zum Einlesen ja. Vor dem Handeln prüfen Sie das Gesetz oder fragen nach.",
+   "warum_einfach": "Die KI klingt sicher, auch wenn sie falsch liegt. Manchmal nennt sie Regeln aus Deutschland. Den Schaden haben Sie, nicht die KI. Lesen Sie den Artikel im Gesetz nach. Bei Streit hilft eine Fachperson.",
+   "beispiel": "Wirt Beat will einer Köchin im dritten Dienstjahr kündigen. Die KI nennt einen Monat Frist. Im Gesetz stehen zwei Monate.",
+   "stichworte": [
+    "rechtsauskunft",
+    "recht",
+    "gesetz",
+    "kündigungsfrist",
+    "frist",
+    "steuern",
+    "mehrwertsteuer",
+    "anwalt",
+    "halluzination",
+    "falsche antwort",
+    "einsprache",
+    "beschwerde"
+   ],
+   "weiter": "fachperson"
+  },
+  {
    "id": "C1",
    "slug": "chatbot-website",
    "titel": "Darf ich einen KI-Chatbot auf meiner Website einsetzen?",
@@ -991,7 +1056,7 @@
    "kategorie": "kommunikation",
    "ampel": "gelb",
    "kurz": "Ja, aber prüfen und nicht täuschen.",
-   "warum": "KI-Output kann geschützte Inhalte enthalten (Memory-Effekt); wer ihn verwendet, haftet auch ohne Wissen. Täuschende kommerzielle Kommunikation, etwa Bilder, die ein Produkt anders zeigen als es ist, ist unlauter.",
+   "warum": "KI-Output kann geschützte Inhalte enthalten (Memory-Effekt); wer ihn verwendet, haftet auch ohne Wissen. Täuschende kommerzielle Kommunikation, etwa Bilder, die ein Produkt anders zeigen als es ist, ist unlauter. Für Publikum in der EU gilt seit August 2026 eine Hinweispflicht. Sie betrifft auch KI-Bilder, die ein Produkt täuschend echt und falsch zeigen. Ein echtes Produkt vor KI-Hintergrund ist meist kein Problem.",
    "so_gehts": [
     "Bildsuche auf ähnliche Werke",
     "Auf Wasserzeichen, Signaturen, erkennbare Personen achten",
@@ -1010,7 +1075,8 @@
    "quellen": [
     "Q22",
     "Q35",
-    "Q31"
+    "Q31",
+    "Q78"
    ],
    "datenklassen": [
     "allgemein"
@@ -1024,7 +1090,7 @@
    ],
    "eu_relevant": true,
    "kurz_einfach": "Ja. Prüfen Sie das Bild und täuschen Sie niemanden.",
-   "warum_einfach": "Ein KI-Bild kann fremde Werke enthalten. Dann haften Sie, auch ohne es zu wissen. Ein Bild darf ein Produkt nicht besser zeigen, als es ist.",
+   "warum_einfach": "Ein KI-Bild kann fremde Werke enthalten. Dann haften Sie, auch ohne es zu wissen. Ein Bild darf ein Produkt nicht besser zeigen, als es ist. Für Kunden in der EU müssen Sie täuschend echte KI-Bilder kennzeichnen.",
    "beispiel": "Ein Café nutzt ein KI-Bild für die Herbst-Werbung. Es zeigt Stimmung, nicht das echte Menü.",
    "stichworte": [
     "bild",
@@ -1093,14 +1159,15 @@
    "kategorie": "kommunikation",
    "ampel": "rot",
    "kurz": "Nur mit Einwilligung und klarer Kennzeichnung.",
-   "warum": "Der EDÖB verlangt, dass manipulierte Gesichter, Bilder oder Stimmen identifizierbarer Personen immer klar gekennzeichnet werden; teils ist es strafbar. Wer die Identität einer Person ohne Einwilligung verwendet, um zu schaden oder sich einen Vorteil zu verschaffen, macht sich wegen Identitätsmissbrauch strafbar.",
+   "warum": "Der EDÖB verlangt, dass manipulierte Gesichter, Bilder oder Stimmen identifizierbarer Personen immer klar gekennzeichnet werden; teils ist es strafbar. Wer die Identität einer Person ohne Einwilligung verwendet, um zu schaden oder sich einen Vorteil zu verschaffen, macht sich wegen Identitätsmissbrauch strafbar. In der EU müssen Betriebe Deepfakes seit August 2026 kennzeichnen. Das gilt auch für Schweizer Firmen, wenn sie das Publikum in der EU ansprechen. Seit dem 2. Dezember 2026 ist dort KI für intime Bilder ohne ausdrückliche Einwilligung verboten.",
    "so_gehts": [
     "Schriftliche Einwilligung",
     "Sichtbare Kennzeichnung"
    ],
    "finger_weg": [
     "Promi- oder Konkurrenz-Deepfakes",
-    "Stimme des Chefs ohne Zustimmung"
+    "Stimme des Chefs ohne Zustimmung",
+    "Intime KI-Bilder von realen Personen ohne ausdrückliche Einwilligung"
    ],
    "recht": [
     {
@@ -1111,7 +1178,9 @@
    "quellen": [
     "Q08",
     "Q41",
-    "Q63"
+    "Q63",
+    "Q78",
+    "Q99"
    ],
    "datenklassen": [
     "bild_stimme"
@@ -1182,7 +1251,7 @@
    "kategorie": "kommunikation",
    "ampel": "gruen",
    "kurz": "In der Schweiz keine allgemeine Pflicht; bei Täuschungsgefahr und für EU-Publikum teils schon.",
-   "warum": "Eine Kennzeichnung kann sich aus UWG und DSG ergeben, wo Täuschungsgefahr besteht. Die EU verlangt seit August 2026 die Kennzeichnung von KI-Texten, die die Öffentlichkeit über Themen von öffentlichem Interesse informieren, ausser ein Mensch hat sie redaktionell geprüft und trägt die Verantwortung. Freiwillige EU-Icons stehen zur Verfügung; sie ersetzen den gesetzlich verlangten Hinweis aber nicht.",
+   "warum": "Eine Kennzeichnung kann sich aus UWG und DSG ergeben, wo Täuschungsgefahr besteht. Die EU verlangt seit August 2026 die Kennzeichnung von KI-Texten, die die Öffentlichkeit über Themen von öffentlichem Interesse informieren, ausser ein Mensch hat sie redaktionell geprüft und trägt die Verantwortung. Freiwillige EU-Icons stehen zur Verfügung; sie ersetzen den gesetzlich verlangten Hinweis aber nicht. Normale Werbetexte und Produktbeschreibungen fallen nicht unter diese EU-Pflicht. Heikel sind Aussagen zu Gesundheit, Sicherheit oder Nachhaltigkeit.",
    "so_gehts": [
     "Im Zweifel kennzeichnen, z. B. «mit KI-Unterstützung erstellt und geprüft»"
    ],
@@ -1268,9 +1337,9 @@
    "kategorie": "kommunikation",
    "ampel": "gelb",
    "kurz": "Nur mit vorheriger Einwilligung (Opt-in), korrektem Absender und Hinweis auf eine kostenlose Abmeldung.",
-   "warum": "Massenwerbung per E-Mail oder SMS ist nur mit vorheriger Einwilligung erlaubt. Ausnahme: Wer beim Verkauf die Kontaktdaten erhalten und dabei auf die Ablehnungsmöglichkeit hingewiesen hat, darf diesen Kunden Werbung für eigene ähnliche Angebote senden. Die KI ändert daran nichts.",
+   "warum": "Massenwerbung per E-Mail oder SMS ist nur mit vorheriger Einwilligung erlaubt. Ausnahme: Wer beim Verkauf die Kontaktdaten erhalten und dabei auf die Ablehnungsmöglichkeit hingewiesen hat, darf diesen Kunden Werbung für eigene ähnliche Angebote senden. Die KI ändert daran nichts. Die Einwilligung muss der Absender beweisen können: Der EDÖB hat 2026 einer Firma die Datenbearbeitung für Werbung verboten, weil ihr dieser Beweis fehlte, und die Löschung angeordnet.",
    "so_gehts": [
-    "Einwilligungen dokumentieren",
+    "Einwilligungen mit Datum und Wortlaut speichern",
     "Jede Nachricht mit Abmeldemöglichkeit",
     "Absender klar angeben"
    ],
@@ -1285,7 +1354,8 @@
     }
    ],
    "quellen": [
-    "Q66"
+    "Q66",
+    "Q117"
    ],
    "datenklassen": [
     "personendaten"
@@ -1318,14 +1388,15 @@
    "kategorie": "kommunikation",
    "ampel": "gelb",
    "kurz": "Ja, transparent und verhältnismässig; bei Profiling mit hohem Risiko in der Regel nur mit ausdrücklicher Einwilligung.",
-   "warum": "Profiling mit hohem Risiko liegt vor, wenn durch Verknüpfung von Daten wesentliche Persönlichkeitsmerkmale beurteilt werden können. Stützt sich die Bearbeitung auf eine Einwilligung, muss diese ausdrücklich sein; andere Rechtfertigungen sind bei solchen Profilen selten tragfähig. Bei hohem Risiko ist zudem eine DSFA nötig.",
+   "warum": "Profiling mit hohem Risiko liegt vor, wenn durch Verknüpfung von Daten wesentliche Persönlichkeitsmerkmale beurteilt werden können. Stützt sich die Bearbeitung auf eine Einwilligung, muss diese ausdrücklich sein; andere Rechtfertigungen sind bei solchen Profilen selten tragfähig. Bei hohem Risiko ist zudem eine DSFA nötig. Der EDÖB hat 2026 einer Wirtschaftsauskunftei untersagt, Bonitätsdaten für Marketing zu verwenden. Der Entscheid ist noch nicht rechtskräftig.",
    "so_gehts": [
     "In der Datenschutzerklärung erklären",
     "Datensparsam profilieren",
     "Bei umfassenden Persönlichkeitsprofilen Einwilligung einholen"
    ],
    "finger_weg": [
-    "Rückschlüsse auf Gesundheit, Religion oder politische Haltung"
+    "Rückschlüsse auf Gesundheit, Religion oder politische Haltung",
+    "Bonitätsdaten für Werbung verwenden"
    ],
    "recht": [
     {
@@ -1335,7 +1406,8 @@
    ],
    "quellen": [
     "Q62",
-    "Q08"
+    "Q08",
+    "Q118"
    ],
    "datenklassen": [
     "personendaten",
@@ -1536,14 +1608,15 @@
    "kategorie": "entscheide",
    "ampel": "gelb",
    "kurz": "Möglich, wenn bei wichtigen Folgen ein Mensch entscheidet, informiert wird und eine DSFA geprüft ist.",
-   "warum": "Kreditscoring ist im EU AI Act Hochrisiko-KI (Pflichten ab 2.12.2027). In der Schweiz gelten die Regeln zu automatisierten Einzelentscheiden; Finanzinstitute müssen zusätzlich die FINMA-Erwartungen erfüllen.",
+   "warum": "Kreditscoring ist im EU AI Act Hochrisiko-KI (Pflichten ab 2.12.2027). In der Schweiz gelten die Regeln zu automatisierten Einzelentscheiden; Finanzinstitute müssen zusätzlich die FINMA-Erwartungen erfüllen. Gilt für Sie die DSGVO, müssen Sie einen automatischen Entscheid verständlich erklären; ein Verweis auf den Algorithmus genügt laut Europäischem Gerichtshof nicht. Der EDÖB hat 2026 einer Wirtschaftsauskunftei untersagt, Bonitätsdaten für Marketing zu verwenden. Der Entscheid ist noch nicht rechtskräftig.",
    "so_gehts": [
     "Menschliche Letztentscheidung",
     "Betroffene informieren",
     "Modell auf Diskriminierung prüfen"
    ],
    "finger_weg": [
-    "Ablehnung allein durch Score"
+    "Ablehnung allein durch Score",
+    "Bonitätsdaten für Werbung verwenden"
    ],
    "recht": [
     {
@@ -1555,7 +1628,10 @@
     "Q34",
     "Q21",
     "Q62",
-    "Q25"
+    "Q25",
+    "Q77",
+    "Q103",
+    "Q118"
    ],
    "datenklassen": [
     "personendaten"
@@ -1587,7 +1663,7 @@
    "kategorie": "produkte_eu",
    "ampel": "gelb",
    "kurz": "Ja, sobald die Ergebnisse in der EU genutzt werden.",
-   "warum": "Laut KMU-Portal können auch Anbieter und Betreiber aus Drittländern betroffen sein, wenn Ergebnisse ihrer KI-Systeme in der EU genutzt werden. Personen müssen informiert werden, wenn sie mit einem Chatbot interagieren. Laut Leitlinien der Kommission muss der Hinweis spätestens bei der ersten Interaktion kommen; ein Satz in den AGB genügt nicht.",
+   "warum": "Laut KMU-Portal können auch Anbieter und Betreiber aus Drittländern betroffen sein, wenn Ergebnisse ihrer KI-Systeme in der EU genutzt werden. Personen müssen informiert werden, wenn sie mit einem Chatbot interagieren. Laut Leitlinien der Kommission muss der Hinweis spätestens bei der ersten Interaktion kommen; ein Satz in den AGB genügt nicht. Wer den Chatbot bewusst für Kunden in der EU anbietet, fällt unter das Gesetz. Ein zufälliger, nicht vorhersehbarer Gebrauch in der EU reicht laut Kommission allein nicht.",
    "so_gehts": [
     "Chatbot-Hinweis gleich zu Beginn, nicht nur in den AGB",
     "Prüfen, ob auch die DSGVO gilt"
@@ -1608,7 +1684,7 @@
    ],
    "eu_relevant": true,
    "kurz_einfach": "Ja. Sobald Kunden in der EU ihn nutzen, gilt das EU-Gesetz.",
-   "warum_einfach": "Der EU AI Act gilt auch für Schweizer Firmen. Es reicht, wenn ihre KI in der EU wirkt. Dann müssen Nutzer wissen, dass sie mit einem Chatbot reden.",
+   "warum_einfach": "Der EU AI Act gilt auch für Schweizer Firmen. Es reicht, wenn sie ihre KI Kunden in der EU anbieten. Dann müssen Nutzer wissen, dass sie mit einem Chatbot reden.",
    "beispiel": "Ein Basler Velogeschäft hat viele Kunden aus Lörrach. Sein Chatbot zeigt darum gleich zu Beginn einen KI-Hinweis.",
    "stichworte": [
     "eu",
@@ -1693,7 +1769,8 @@
    ],
    "quellen": [
     "Q34",
-    "Q62"
+    "Q62",
+    "Q77"
    ],
    "datenklassen": [
     "personendaten"
@@ -1704,7 +1781,7 @@
    ],
    "eu_relevant": true,
    "kurz_einfach": "Ja, als Hilfe. Über Noten entscheidet ein Mensch.",
-   "warum_einfach": "Wer von einer Maschine bewertet wird, hat Rechte. Er darf eine Prüfung durch einen Menschen verlangen. In der EU gilt Bildung als Bereich mit hohem Risiko.",
+   "warum_einfach": "Wer von einer Maschine bewertet wird, hat Rechte. Er darf eine Prüfung durch einen Menschen verlangen. In der EU gilt Bildung als Bereich mit hohem Risiko. Strenge Pflichten gelten dort ab Dezember 2027.",
    "beispiel": "Eine Sprachschule lässt Tests von der KI vorkorrigieren. Die Lehrerin prüft und setzt die Note.",
    "stichworte": [
     "prüfung",
@@ -1936,7 +2013,8 @@
    "recht": [],
    "quellen": [
     "Q65",
-    "Q71"
+    "Q71",
+    "Q121"
    ],
    "datenklassen": [
     "besonders_schuetzenswert",
@@ -2200,13 +2278,13 @@
    "titel": "Ich baue eine KI-Funktion in mein Produkt ein und verkaufe es in die EU. Was gilt?",
    "kategorie": "produkte_eu",
    "ampel": "gelb",
-   "kurz": "Sie sind Anbieter nach EU AI Act: Risikostufe bestimmen; Verbote gelten seit Februar 2025, Transparenzpflichten seit August 2026, Hochrisiko-Fristen 2027/2028.",
-   "warum": "Schweizer Unternehmen, die KI-Systeme in der EU in Verkehr bringen, unterliegen der Verordnung. Hochrisiko-Pflichten gelten für eigenständige Systeme (Anhang III) ab 2.12.2027, für KI in regulierten Produkten wie Maschinen (Anhang I) ab 2.8.2028. KMU-Erleichterungen wurden auf kleine Mid-Caps ausgeweitet.",
+   "kurz": "Sie sind Anbieter nach EU AI Act: Risikostufe bestimmen. Verbote gelten seit Februar 2025, neue Verbote seit Dezember 2026, Hinweispflichten seit August 2026. Hochrisiko-Pflichten folgen 2027 und 2028.",
+   "warum": "Schweizer Firmen, die KI in der EU verkaufen, unterliegen der Verordnung. Für eigenständige Hochrisiko-KI (Anhang III) gelten die Pflichten ab 2.12.2027, für KI in Produkten wie Medizinprodukten oder Spielzeug ab 2.8.2028. Maschinen sind ein Sonderfall: Die KI-Anforderungen kommen über die EU-Maschinenverordnung. Erzeugt Ihr Produkt Texte, Bilder, Ton oder Videos, müssen diese maschinenlesbar markiert sein. Das gilt seit dem 2.12.2026 auch für ältere Systeme.",
    "so_gehts": [
     "Rolle und Risikostufe dokumentieren",
     "Transparenzhinweise umsetzen",
     "Bei Hochrisiko: Qualitätsmanagement, Dokumentation, Konformitätsbewertung planen",
-    "Ggf. EU-Vertreter bestellen"
+    "Bei Hochrisiko-KI: einen Bevollmächtigten in der EU bestellen"
    ],
    "finger_weg": [
     "Annehmen, Schweizer Sitz schütze vor EU-Pflichten"
@@ -2216,7 +2294,9 @@
     "Q07",
     "Q29",
     "Q32",
-    "Q34"
+    "Q34",
+    "Q76",
+    "Q77"
    ],
    "datenklassen": [
     "allgemein",
@@ -2230,7 +2310,7 @@
    "eu_relevant": true,
    "kurz_einfach": "Sie gelten als Anbieter nach EU-Recht. Prüfen Sie früh, welche Regeln gelten.",
    "warum_einfach": "Wer KI in die EU verkauft, muss den EU AI Act einhalten. Verbote gelten seit 2025, Hinweispflichten seit August 2026. Strenge Regeln für riskante KI folgen 2027 und 2028.",
-   "beispiel": "Ein Maschinenbauer baut eine KI-Kamera in eine Anlage für Deutschland ein. Er klärt früh, ob sie als Hochrisiko-KI gilt, und plant die Prüfung ein.",
+   "beispiel": "Ein Maschinenbauer baut eine KI-Kamera in eine Anlage für Deutschland ein. Er klärt früh, was die Maschinenverordnung für KI verlangt.",
    "stichworte": [
     "produkt",
     "software",
@@ -2249,18 +2329,21 @@
    "kategorie": "sicherheit",
    "ampel": "rot",
    "kurz": "Nie ohne Rückruf über eine bekannte Nummer und zweite Freigabe zahlen.",
-   "warum": "Das BACS meldet steigende CEO-Betrugsfälle (719 auf 971); KI imitiert Schreibstil und Stimmen, ein Schwyzer Unternehmen verlor mehrere Millionen Franken.",
+   "warum": "Beim BACS stiegen die Meldungen zu CEO-Betrug 2025 von 719 auf 971; KI imitiert Schreibstil und Stimmen, ein Schwyzer Unternehmen verlor mehrere Millionen Franken. Im Dezember 2026 warnte das BACS vor einer neuen Masche: Chat-Einladungen über Microsoft Teams im Namen von Kadermitgliedern.",
    "so_gehts": [
     "Vier-Augen-Prinzip bei Zahlungen und IBAN-Änderungen",
     "Rückruf über bekannte Nummer",
-    "Regeln gelten auch für die Geschäftsleitung"
+    "Regeln gelten auch für die Geschäftsleitung",
+    "In Teams auf den Hinweis «extern» oder «ausserhalb der Organisation» achten"
    ],
    "finger_weg": [
-    "Ausnahmen wegen Zeitdruck oder Geheimhaltung"
+    "Ausnahmen wegen Zeitdruck oder Geheimhaltung",
+    "Dem Namen in einem Chat vertrauen"
    ],
    "recht": [],
    "quellen": [
-    "Q26"
+    "Q26",
+    "Q114"
    ],
    "datenklassen": [
     "bild_stimme"
@@ -2273,7 +2356,7 @@
    ],
    "eu_relevant": false,
    "kurz_einfach": "Nie sofort zahlen. Rufen Sie zurück, und zwar über die Nummer, die Sie kennen.",
-   "warum_einfach": "Betrüger fälschen heute Stimmen und Mails mit KI. Die Fälle nehmen zu. Eine Firma im Kanton Schwyz verlor Millionen.",
+   "warum_einfach": "Betrüger fälschen heute Stimmen und Mails mit KI. Sie schreiben auch über Microsoft Teams. Eine Firma im Kanton Schwyz verlor Millionen.",
    "beispiel": "Die Buchhalterin bekommt einen Anruf «vom Chef». Sie legt auf und ruft ihn auf seiner bekannten Nummer zurück.",
    "stichworte": [
     "betrug",
@@ -2283,7 +2366,10 @@
     "überweisung",
     "deepfake",
     "anruf",
-    "iban"
+    "iban",
+    "teams",
+    "chat",
+    "whatsapp"
    ],
    "weiter": "notfall"
   },
@@ -2554,6 +2640,121 @@
    "weiter": "tool"
   },
   {
+   "id": "B8",
+   "slug": "arbeitszeugnis-mit-ki",
+   "titel": "Darf ich ein Arbeitszeugnis mit KI schreiben?",
+   "kategorie": "personal",
+   "ampel": "gelb",
+   "kurz": "Ja, für den Text. Die Beurteilung kommt von der vorgesetzten Person, und Personaldaten gehören nur in ein geeignetes Tool.",
+   "warum": "Das Zeugnis äussert sich über Art und Dauer des Arbeitsverhältnisses sowie über Leistung und Verhalten (Art. 330a OR). Laut SECO muss es vollständig, wahrheitsgetreu und wohlwollend sein; zweideutige Formulierungen und Zeugniscodes sind unzulässig. Eine KI kennt die Leistung nicht und ergänzt gern Lob oder Floskeln, die nicht stimmen oder als Code gelesen werden. Name, Leistung und Verhalten sind Personendaten: Der Arbeitgeber darf sie nur bearbeiten, soweit sie die Eignung betreffen oder für den Arbeitsvertrag nötig sind (Art. 328b OR). Wer sie einem KI-Anbieter gibt, braucht einen Vertrag zur Auftragsbearbeitung (Art. 9 DSG).",
+   "so_gehts": [
+    "Zuerst selbst in Stichworten beurteilen: Aufgaben, Leistung, Verhalten",
+    "Ohne Namen und erkennbare Details arbeiten oder ein Geschäftskonto mit Vertrag nutzen",
+    "Jeden Satz prüfen: Stimmt er? Ist er klar? Fehlt etwas?",
+    "Zeugnis selbst unterschreiben"
+   ],
+   "finger_weg": [
+    "Das ganze Personaldossier in eine Gratis-KI laden",
+    "Die KI die Leistung beurteilen lassen",
+    "Krankheiten oder private Dinge erwähnen, die nicht ins Zeugnis gehören"
+   ],
+   "recht": [
+    {
+     "norm": "Art. 330a und 328b OR",
+     "quelle": "Q59d"
+    },
+    {
+     "norm": "Art. 9 DSG",
+     "quelle": "Q62"
+    }
+   ],
+   "quellen": [
+    "Q111",
+    "Q59d",
+    "Q62"
+   ],
+   "datenklassen": [
+    "mitarbeitende"
+   ],
+   "berater_klasse": "personendaten",
+   "branchen": [
+    "alle",
+    "hr",
+    "treuhand"
+   ],
+   "eu_relevant": false,
+   "kurz_einfach": "Ja, beim Text darf die KI helfen. Das Urteil fällen Sie.",
+   "warum_einfach": "Ein Zeugnis muss wahr, klar und wohlwollend sein. Die KI kennt die Person nicht. Sie erfindet leicht Lob oder nutzt Floskeln. Lassen Sie den Namen weg. Lesen Sie am Schluss jeden Satz.",
+   "beispiel": "Garagistin Nadia notiert fünf Stichworte zu ihrem Mechaniker, ohne Namen. Die KI macht daraus einen Text. Nadia streicht zwei Sätze, die nicht stimmen.",
+   "stichworte": [
+    "arbeitszeugnis",
+    "zeugnis",
+    "zwischenzeugnis",
+    "referenz",
+    "zeugniscode",
+    "mitarbeitende",
+    "beurteilung",
+    "austritt",
+    "hr"
+   ],
+   "weiter": "tool"
+  },
+  {
+   "id": "B9",
+   "slug": "stellenabbau-wegen-ki",
+   "titel": "Darf ich jemandem kündigen, weil die KI seine Arbeit übernimmt?",
+   "kategorie": "personal",
+   "ampel": "gelb",
+   "kurz": "Grundsätzlich ja, mit Frist, Rücksicht auf Sperrzeiten und ehrlicher Begründung. Ab bestimmten Zahlen gelten die Regeln der Massenentlassung.",
+   "warum": "Ein unbefristetes Arbeitsverhältnis kann jede Vertragspartei kündigen; auf Verlangen ist die Kündigung schriftlich zu begründen (Art. 335 OR). Es gelten die Fristen (Art. 335c OR) und die Sperrzeiten, etwa bei Krankheit oder Schwangerschaft (Art. 336c OR). Eine Massenentlassung liegt vor, wenn innert 30 Tagen aus nicht persönlichen Gründen mindestens 10 Personen betroffen sind (Betriebe mit mehr als 20 und weniger als 100 Mitarbeitenden), 10 Prozent (100 bis 299) oder 30 Personen (ab 300) (Art. 335d OR). Dann muss der Arbeitgeber die Belegschaft vorher anhören und das kantonale Arbeitsamt informieren (Art. 335f und 335g OR); ohne Anhörung ist die Kündigung missbräuchlich (Art. 336 OR). Ein Arbeitspapier von KOF und Universität Zürich vom Dezember 2026 schätzt, dass generative KI mehr als die Hälfte des Anstiegs der Arbeitslosigkeit im Privatsektor seit Ende 2022 erklärt.",
+   "so_gehts": [
+    "Zuerst Umschulung, andere Aufgaben oder natürliche Abgänge prüfen",
+    "Kündigungsfrist, Sperrzeiten, Vertrag und Gesamtarbeitsvertrag prüfen",
+    "Bei mehreren Kündigungen vorher eine Fachperson oder das kantonale Arbeitsamt fragen",
+    "Den wahren Grund nennen und das Gespräch persönlich führen"
+   ],
+   "finger_weg": [
+    "KI als Grund vorschieben, wenn es um etwas anderes geht",
+    "Eine KI auswählen lassen, wem Sie kündigen",
+    "Bei einer Massenentlassung zuerst kündigen und erst danach informieren"
+   ],
+   "recht": [
+    {
+     "norm": "Art. 335, 335c bis 335g, 336 und 336c OR",
+     "quelle": "Q59d"
+    }
+   ],
+   "quellen": [
+    "Q59d",
+    "Q112"
+   ],
+   "datenklassen": [
+    "mitarbeitende"
+   ],
+   "berater_klasse": "personendaten",
+   "branchen": [
+    "alle",
+    "hr"
+   ],
+   "eu_relevant": false,
+   "kurz_einfach": "Meist ja, mit der normalen Frist. Bei vielen Kündigungen gelten strenge Regeln.",
+   "warum_einfach": "Sie dürfen kündigen, wenn eine Stelle wegfällt. Es gelten Fristen und Sperrzeiten, etwa bei Krankheit. Wollen Sie vielen auf einmal kündigen? Dann müssen Sie vorher das Team anhören. Auch das Arbeitsamt müssen Sie informieren.",
+   "beispiel": "Ein Übersetzungsbüro mit 30 Leuten will wegen KI zwölf Stellen streichen. Die Chefin fragt zuerst das Team nach Vorschlägen. Sie meldet den Plan dem Kanton.",
+   "stichworte": [
+    "kündigung",
+    "kündigen",
+    "stellenabbau",
+    "entlassung",
+    "massenentlassung",
+    "stelle",
+    "arbeitsplatz",
+    "ersetzen",
+    "sozialplan",
+    "job weg"
+   ],
+   "weiter": "fachperson"
+  },
+  {
    "id": "C10",
    "slug": "produkt-webtexte",
    "titel": "Darf ich Produkt- und Webtexte mit KI entwerfen?",
@@ -2604,6 +2805,75 @@
    "weiter": "tool"
   },
   {
+   "id": "C11",
+   "slug": "ki-sagt-falsches-ueber-betrieb",
+   "titel": "ChatGPT sagt Falsches über meinen Betrieb. Was kann ich tun?",
+   "kategorie": "kommunikation",
+   "ampel": "gelb",
+   "kurz": "Beweise sichern, die eigenen Angaben und Verzeichnisse korrigieren, den Fehler beim Anbieter melden. Bei Schaden rechtlich prüfen lassen.",
+   "warum": "Laut «KMU Digital Pulse 2026» haben 58 Prozent der KMU noch nie nachgeschaut, was KI über ihr Unternehmen ausgibt. Eine Messung mit 98 Deutschschweizer KMU zeigt, dass KI-Dienste sich oft auf Verzeichnisse wie local.ch oder search.ch stützen; dort lohnt sich die Korrektur zuerst. Rechtlich schützt das DSG nur natürliche Personen (Art. 2 DSG): Wer namentlich falsch genannt wird, kann Berichtigung verlangen (Art. 32 DSG), die Firma selbst nicht. Für sie kommen der Persönlichkeitsschutz (Art. 28 ZGB) und das Verbot herabsetzender unrichtiger Äusserungen (Art. 3 Abs. 1 lit. a und Art. 9 UWG) in Frage. Wie Schweizer Gerichte das bei KI-Antworten beurteilen, ist offen.",
+   "so_gehts": [
+    "Einmal im Quartal mehrere KI-Dienste nach Ihrem Betrieb fragen",
+    "Falsche Antwort mit Datum, Frage und Quellen als Bildschirmfoto sichern",
+    "Website, Google-Profil, local.ch und search.ch auf den gleichen Stand bringen",
+    "Fehler im Chat und beim Anbieter melden"
+   ],
+   "finger_weg": [
+    "Selbst gefälschte Bewertungen streuen, um die KI zu beeinflussen",
+    "Falsche Angaben über die Konkurrenz verbreiten"
+   ],
+   "recht": [
+    {
+     "norm": "Art. 2 und 32 DSG",
+     "quelle": "Q62"
+    },
+    {
+     "norm": "Art. 28 ZGB",
+     "quelle": "Q93"
+    },
+    {
+     "norm": "Art. 3 Abs. 1 lit. a und Art. 9 UWG",
+     "quelle": "Q59g"
+    }
+   ],
+   "quellen": [
+    "Q84",
+    "Q113",
+    "Q62",
+    "Q93",
+    "Q59g"
+   ],
+   "datenklassen": [
+    "allgemein"
+   ],
+   "berater_klasse": "allgemein",
+   "branchen": [
+    "alle",
+    "marketing",
+    "handel",
+    "gastro"
+   ],
+   "eu_relevant": false,
+   "kurz_einfach": "Foto machen, eigene Angaben im Netz prüfen und den Fehler melden.",
+   "warum_einfach": "Die KI holt vieles aus der Website und aus Listen wie local.ch. Sind diese Angaben alt, wird auch die Antwort falsch. Berichtigen Sie zuerst dort. Gibt es einen Schaden? Dann fragen Sie eine Fachperson.",
+   "beispiel": "ChatGPT schreibt, das Restaurant Sonne habe am Montag zu. Das war früher so. Wirtin Lea ändert den alten Eintrag im Verzeichnis und meldet den Fehler.",
+   "stichworte": [
+    "falsche angaben",
+    "ruf",
+    "reputation",
+    "sichtbarkeit",
+    "geo",
+    "ki-suche",
+    "google",
+    "local.ch",
+    "öffnungszeiten",
+    "berichtigung",
+    "verleumdung",
+    "firmenprofil"
+   ],
+   "weiter": "fachperson"
+  },
+  {
    "eu_relevant": false,
    "id": "A16",
    "slug": "ki-agent-handelt",
@@ -2611,7 +2881,7 @@
    "kategorie": "daten_tools",
    "ampel": "gelb",
    "kurz": "Ja, mit engen Rechten, menschlicher Freigabe für folgenreiche Schritte und einem Protokoll.",
-   "warum": "Das Bundesamt für Justiz ordnet KI-Anwendungen als technische Hilfsmittel der Partei zu, die sie einsetzt: Was der Agent erklärt oder falsch macht, fällt in den Risikobereich der Firma. Bei einer Vertragsverletzung muss die Firma ihr fehlendes Verschulden beweisen (Art. 97 OR). Das DSG verlangt datenschutzfreundliche Voreinstellungen und angemessene Datensicherheit (Art. 7 und 8 DSG). Internationale Cyberbehörden empfehlen minimale Rechte und eine menschliche Freigabe vor folgenreichen Aktionen.",
+   "warum": "Bundesrat und Bundesamt für Justiz ordnen KI-Agenten als technische Hilfsmittel der Partei zu, die sie einsetzt: Was der Agent erklärt oder falsch macht, fällt in den Risikobereich der Firma. Bei einem gültig abgeschlossenen Vertrag besteht laut Bundesrat grundsätzlich kein Widerrufsrecht. Bei einer Vertragsverletzung muss die Firma ihr fehlendes Verschulden beweisen (Art. 97 OR). Das DSG verlangt datenschutzfreundliche Voreinstellungen und angemessene Datensicherheit (Art. 7 und 8 DSG). Internationale Cyberbehörden empfehlen minimale Rechte und eine menschliche Freigabe vor folgenreichen Aktionen.",
    "so_gehts": [
     "Nur die Zugänge geben, die der Agent für die Aufgabe braucht. Kein Zugriff auf Bank oder Zahlungen",
     "Senden, Bestellen und Bezahlen erst nach Bestätigung durch einen Menschen; Betragslimit setzen",
@@ -2635,7 +2905,8 @@
     "Q85",
     "Q86",
     "Q62",
-    "Q59d"
+    "Q59d",
+    "Q116"
    ],
    "datenklassen": [
     "personendaten",
@@ -2660,7 +2931,8 @@
     "einkaufen",
     "buchen",
     "operator",
-    "haftung"
+    "haftung",
+    "widerruf"
    ],
    "weiter": "richtlinie"
   },
@@ -2779,6 +3051,68 @@
    "weiter": "tool"
   },
   {
+   "id": "A21",
+   "slug": "ki-mit-mail-und-drive-verbinden",
+   "titel": "Darf ich ChatGPT oder Claude mit meiner Firmenmail oder dem Firmenlaufwerk verbinden?",
+   "kategorie": "daten_tools",
+   "ampel": "gelb",
+   "kurz": "Ja, im Geschäftskonto mit Vertrag, wenigen Verbindungen und Freigabe vor jedem Senden, Teilen oder Löschen.",
+   "warum": "Mit einem Konnektor (auch «App» oder «Plugin») liest die KI Mails und Dateien aus Gmail, Outlook oder Drive und kann je nach Freigabe auch senden, teilen oder löschen. Rechtlich gibt die Firma damit Personendaten an einen Auftragsbearbeiter: Das geht nur mit Vertrag, geprüfter Datensicherheit und ohne entgegenstehende Geheimhaltungspflicht (Art. 9 DSG). OpenAI trainiert bei Business, Enterprise und Edu standardmässig nicht mit Daten aus Apps. Bei Privatkonten (Free, Go, Plus, Pro) ist das je nach Einstellung möglich; für Google-Apps gelten Sonderregeln. OpenAI schreibt selbst, die Schutzmassnahmen beseitigten das Risiko von Prompt Injection nicht. In ChatGPT Business sind viele Apps von Anfang an eingeschaltet, die Verwaltung muss also aktiv auswählen.",
+   "so_gehts": [
+    "Nur im Geschäftskonto mit Auftragsbearbeitungsvertrag verbinden",
+    "In der Verwaltung festlegen, welche Verbindungen erlaubt sind. Den Rest ausschalten",
+    "Mit Lesezugriff starten. Senden, Teilen und Löschen immer einzeln bestätigen",
+    "Verbindungen trennen, die niemand mehr braucht"
+   ],
+   "finger_weg": [
+    "Firmenmail mit einem privaten KI-Konto verbinden",
+    "Bestätigungen ausschalten, damit es schneller geht",
+    "Postfächer mit Patienten-, Mandats- oder Bankkundendaten ohne Abklärung verbinden"
+   ],
+   "recht": [
+    {
+     "norm": "Art. 8 und 9 DSG",
+     "quelle": "Q62"
+    }
+   ],
+   "quellen": [
+    "Q105",
+    "Q106",
+    "Q107",
+    "Q86",
+    "Q62"
+   ],
+   "datenklassen": [
+    "personendaten",
+    "geschaeftsgeheimnis"
+   ],
+   "berater_klasse": "personendaten",
+   "branchen": [
+    "alle"
+   ],
+   "eu_relevant": false,
+   "kurz_einfach": "Ja, aber nur mit dem Konto der Firma. Nie mit Ihrem eigenen.",
+   "warum_einfach": "Die KI liest dann alle Mails und Dateien mit, die Sie sehen. Darin stehen Daten von Kunden. Dafür braucht es einen Vertrag mit dem Anbieter. Eine fremde Mail kann der KI heimlich Befehle geben. Darum geben Sie jedes Senden selbst frei.",
+   "beispiel": "Malerin Sandra verbindet das Firmenkonto der KI mit ihrem Postfach. Die KI sucht Anfragen und entwirft Antworten. Senden klickt Sandra selbst.",
+   "stichworte": [
+    "konnektor",
+    "konnektoren",
+    "connector",
+    "app",
+    "plugin",
+    "gmail",
+    "outlook",
+    "google drive",
+    "onedrive",
+    "verbinden",
+    "postfach",
+    "mcp",
+    "zugriff",
+    "firmenmail"
+   ],
+   "weiter": "vorlage:checkliste-tool"
+  },
+  {
    "eu_relevant": false,
    "id": "F3",
    "slug": "neue-iban-lieferant",
@@ -2786,11 +3120,12 @@
    "kategorie": "sicherheit",
    "ampel": "rot",
    "kurz": "Nein. Eine neue Bankverbindung nur nach Rückruf über eine bekannte Nummer übernehmen.",
-   "warum": "Beim Business E-Mail Compromise dringen Angreifer in ein Mailkonto ein und verschicken echte Rechnungen mit geänderter IBAN erneut. Das BACS rät, telefonisch oder persönlich nachzufragen, nicht per Antwort auf die Mail. Mit KI werden solche Mails fehlerfrei und glaubwürdig. Das ausbezahlte Geld ist meist verloren.",
+   "warum": "Beim Business E-Mail Compromise dringen Angreifer in ein Mailkonto ein und verschicken echte Rechnungen mit geänderter IBAN erneut. Das BACS rät, telefonisch oder persönlich nachzufragen, nicht per Antwort auf die Mail. Mit KI werden solche Mails fehlerfrei und glaubwürdig. Das ausbezahlte Geld ist meist verloren. Beim Lohnkonto läuft es gleich: Betrüger geben sich bei der Personalabteilung als Mitarbeitende aus.",
    "so_gehts": [
     "Neue IBAN nur nach Rückruf über die Nummer aus Vertrag oder Stammdaten",
     "Änderungen der Stammdaten von einer zweiten Person freigeben lassen",
-    "Bei QR-Rechnungen IBAN und Empfänger mit den Stammdaten vergleichen"
+    "Bei QR-Rechnungen IBAN und Empfänger mit den Stammdaten vergleichen",
+    "Gleiche Regel fürs Lohnkonto: neue IBAN von Mitarbeitenden persönlich bestätigen lassen"
    ],
    "finger_weg": [
     "Auf die Mail antworten, um die IBAN zu bestätigen",
@@ -2806,7 +3141,8 @@
     "Q90",
     "Q92",
     "Q26",
-    "Q73"
+    "Q73",
+    "Q115"
    ],
    "datenklassen": [
     "allgemein"
@@ -2816,7 +3152,8 @@
     "alle",
     "treuhand",
     "handel",
-    "bau"
+    "bau",
+    "hr"
    ],
    "kurz_einfach": "Nein. Rufen Sie den Lieferanten an, und zwar über die Nummer, die Sie kennen.",
    "warum_einfach": "Betrüger lesen fremde Mails mit. Sie schicken echte Rechnungen mit falscher Kontonummer. Mit KI sind diese Mails fehlerfrei. Eine Antwort-Mail landet beim Betrüger.",
@@ -2831,9 +3168,73 @@
     "rechnungsbetrug",
     "qr-rechnung",
     "bec",
-    "falsche iban"
+    "falsche iban",
+    "lohnkonto",
+    "lohn"
    ],
    "weiter": "notfall"
+  },
+  {
+   "id": "F4",
+   "slug": "beleg-mit-ki-erstellen",
+   "titel": "Darf ich einen verlorenen Beleg mit KI nachmachen?",
+   "kategorie": "sicherheit",
+   "ampel": "rot",
+   "kurz": "Nein. Ein nachgemachter Beleg, der als echt gelten soll, kann Urkundenfälschung sein.",
+   "warum": "Wer eine Urkunde fälscht oder eine gefälschte zur Täuschung gebraucht, um sich oder anderen einen unrechtmässigen Vorteil zu verschaffen, riskiert bis zu fünf Jahre Freiheitsstrafe oder eine Geldstrafe (Art. 251 StGB). Urkunden sind auch Bilder und Dateien, die eine rechtlich bedeutsame Tatsache beweisen sollen (Art. 110 Abs. 4 StGB). Wer damit Geld erschleicht, kann zusätzlich wegen Betrugs strafbar sein (Art. 146 StGB). Die Buchführung muss wahrheitsgetreu und belegt sein (Art. 957a OR). Bildgeneratoren erzeugen heute täuschend echte Quittungen.",
+   "so_gehts": [
+    "Beim Restaurant oder Laden eine Kopie des Belegs verlangen",
+    "Sonst offen als Ersatzbeleg notieren: Datum, Betrag, Zweck, Unterschrift. Mit dem Treuhandbüro klären, ob das genügt",
+    "Als Betrieb: Belege stichprobenweise mit der Kartenabrechnung vergleichen",
+    "Im Spesenreglement festhalten, was bei verlorenen Belegen gilt"
+   ],
+   "finger_weg": [
+    "Datum, Betrag oder Firma auf einem Beleg mit KI ändern",
+    "Fotos von Schäden für die Versicherung mit KI «verbessern»",
+    "Bei einem Verdacht sofort beschuldigen, ohne nachzufragen"
+   ],
+   "recht": [
+    {
+     "norm": "Art. 110 Abs. 4, Art. 146 und Art. 251 StGB",
+     "quelle": "Q63"
+    },
+    {
+     "norm": "Art. 957a OR",
+     "quelle": "Q59d"
+    }
+   ],
+   "quellen": [
+    "Q63",
+    "Q59d"
+   ],
+   "datenklassen": [
+    "allgemein"
+   ],
+   "berater_klasse": "allgemein",
+   "branchen": [
+    "alle",
+    "treuhand",
+    "gastro",
+    "bau"
+   ],
+   "eu_relevant": false,
+   "kurz_einfach": "Nein. Das kann eine Straftat sein. Fragen Sie nach einer Kopie.",
+   "warum_einfach": "Ein Beleg ist ein Beweis. Wer ihn fälscht, um Geld zu bekommen, macht sich strafbar. Das gilt auch für kleine Beträge und für Bilder. Schreiben Sie lieber offen auf, dass der Beleg fehlt.",
+   "beispiel": "Monteur Dario hat die Quittung vom Mittagessen verloren. Er ruft im Restaurant an und bekommt eine Kopie. Eine KI fragt er nicht.",
+   "stichworte": [
+    "beleg",
+    "quittung",
+    "spesen",
+    "spesenbetrug",
+    "rechnung fälschen",
+    "fälschung",
+    "urkundenfälschung",
+    "schadenfoto",
+    "versicherung",
+    "kassenzettel",
+    "verloren"
+   ],
+   "weiter": "fachperson"
   },
   {
    "eu_relevant": false,

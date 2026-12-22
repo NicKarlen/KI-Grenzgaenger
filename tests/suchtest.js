@@ -47,6 +47,12 @@ const FAELLE = [
   { q: "Ich bin Vermögensverwalter, darf ich Kundendossiers mit Copilot bearbeiten?", erst: ["A20"] },
   { q: "Darf ich die Stimme meines Chefs mit KI klonen?", erst: ["C4"] },
   { q: "Darf ich Mietbewerbungen automatisch prüfen lassen?", unter3: ["E3"] },  // zweideutig: B2 nennt «automatisch» und «prüfen» wörtlich
+  { q: "Darf ich ChatGPT mit meinem Outlook-Postfach verbinden?", erst: ["A21"] },
+  { q: "Stimmt die Kündigungsfrist, die mir ChatGPT nennt?", unter3: ["A22"] },
+  { q: "Darf ich ein Arbeitszeugnis von ChatGPT schreiben lassen?", erst: ["B8"] },
+  { q: "Darf ich Leute entlassen, weil die KI ihre Arbeit macht?", unter3: ["B9"] },
+  { q: "ChatGPT nennt falsche Öffnungszeiten von meinem Restaurant", erst: ["C11"] },
+  { q: "Quittung verloren, darf ich sie mit KI nachmachen?", erst: ["F4"] },
   // Stichworte, Tippfehler, andere Produkte
   { q: "Bewerbungen", erst: ["B1"] },
   { q: "bewerbng", unter3: ["B1"] },
@@ -54,6 +60,9 @@ const FAELLE = [
   { q: "Meeting", erst: ["D1"] },
   { q: "Claude Kundenmail", erst: ["A1"] },
   { q: "Newsletter", erst: ["C8"] },
+  { q: "Arbeitszeugnis", erst: ["B8"] },
+  { q: "Spesen Beleg", erst: ["F4"] },
+  { q: "Lohnkonto", erst: ["F3"] },
   { q: "Bonität", erst: ["E1"] },
   { q: "Sturzerkennung", erst: ["H3"] },
   { q: "Baustelle Kamera", erst: ["H2"] },

@@ -7,11 +7,11 @@ Stand der Daten: {{ stand }}. Dies ist eine redaktionelle Einschätzung auf Basi
 ## Das Wichtigste in Kürze
 
 - **«Hosting in der Schweiz» reicht als Angabe nicht.** Wer wissen will, wo die Daten sind, muss vier Dinge prüfen: wo gespeichert wird, wo die KI rechnet, wem der Anbieter gehört und welche weiteren Dienstleister mitlesen (zum Beispiel bei der Websuche). Mehr dazu im nächsten Kapitel.
-- **Echte Schweizer Datenhaltung gibt es, aber nur mit offenen Modellen.** Infomaniak, Swisscom, Sunrise/Phoeniqs und weitere Anbieter betreiben frei verfügbare Modelle (z.B. Qwen, Mistral, DeepSeek, gpt-oss oder das Schweizer Apertus) in Schweizer Rechenzentren. Die Preise liegen teils unter einem Franken pro Million Wörter-Bausteine (Tokens).
+- **Echte Schweizer Datenhaltung gibt es, aber nur mit offenen Modellen.** Infomaniak, Swisscom, Sunrise/PHOENIQS und weitere Anbieter betreiben frei verfügbare Modelle (z.B. Qwen, Mistral, DeepSeek, gpt-oss oder das Schweizer Apertus) in Schweizer Rechenzentren. Die Preise liegen teils unter einem Franken pro Million Wörter-Bausteine (Tokens).
 - **ChatGPT, Claude und Gemini laufen bestenfalls in Europa, kaum je nur in der Schweiz.** Für die bekannten US-Modelle ist die «EU-Datenzone» meist die beste verfügbare Option, und die Schweiz ist darin oft eingeschlossen.
 - **Die Websuche ist die grösste Lücke.** Sobald ein KI-Assistent im Internet sucht, gehen Ihre Fragen häufig an eine Suchmaschine, für die der Datenschutzvertrag nicht gilt. Für sensible Daten sollte die Websuche ausgeschaltet sein.
 - **Gratis- und Privatversionen sind für Firmendaten ungeeignet.** Das gilt für alle Anbieter ohne Ausnahme.
-- **Der Markt bewegt sich schnell.** 2026 haben Cohere und Aleph Alpha ihre Fusion vereinbart, DeepL arbeitet neu mit AWS, Sunrise und Kuble sind mit Schweizer KI-Plattformen gestartet, GitHub Copilot bietet eine EU-Datenhaltung an, und Microsoft holt die Claude-Modelle in Copilot ab Dezember 2026 in die EU Data Boundary. Prüfen Sie Verträge und Einstellungen darum regelmässig.
+- **Der Markt bewegt sich schnell.** 2026 haben Cohere und Aleph Alpha ihre Fusion vereinbart, DeepL arbeitet neu mit AWS, Sunrise und Kuble sind mit Schweizer KI-Plattformen gestartet, GitHub Copilot bietet eine EU-Datenhaltung an, und Microsoft betreibt einzelne Claude-Modelle in Copilot seit Dezember 2026 in der EU Data Boundary. Prüfen Sie Verträge und Einstellungen darum regelmässig.
 
 **Das Verzeichnis in Zahlen:** {{ anzahl }} Tools, davon {{ anzahl_schweiz }} von Schweizer, {{ anzahl_europa }} von europäischen und {{ anzahl_usa }} von US-Anbietern. Bei {{ anzahl_ch_moeglich }} Tools können die Daten vollständig in der Schweiz bleiben, bei weiteren {{ anzahl_eu_moeglich }} in Europa (inkl. Schweiz). {{ anzahl_vischer }} Einträge hat die Kanzlei VISCHER rechtlich bewertet.
 
@@ -55,32 +55,37 @@ Der Schweizer Markt bietet 2026 Verarbeitung ausschliesslich in der Schweiz, abe
 | --- | --- | --- | --- |
 | [Infomaniak AI Services](tool:ch-infomaniak-ai-services) | eigenes RZ Genf | Qwen, Kimi, Mistral Small, Apertus | Anfragen werden nicht gespeichert |
 | [Swisscom Swiss AI Platform](tool:ch-swisscom-swiss-ai-platform) | Swisscom-RZ | Apertus u.a. | auf Grossunternehmen ausgerichtet |
-| [Phoeniqs kvant AI](tool:ch-phoeniqs-kvant-ai) | Basel, Zürich | GLM, DeepSeek, Qwen, Llama, Apertus | auch On-Prem; betreibt Sunrise-Angebot |
+| [PHOENIQS AI](tool:ch-phoeniqs-kvant-ai) (früher kvant AI) | Basel, Zürich | GLM, DeepSeek, Qwen, Llama, Apertus | Technik hinter Sunrise und Safe Swiss Cloud |
 | [stepping stone](tool:ch-steppingstone-models) | eigene RZ | DeepSeek, gpt-oss, OCR-Modelle | Partner von Keera |
-| [CSCS](tool:ch-cscs-apertus) | Lugano | Apertus, Kimi, GLM | öffentliches Rechenzentrum, sehr günstig |
-| [Safe Swiss Cloud](tool:ch-safeswisscloud-pai-api) | CH | über 25 offene Modelle | Schweizer Eigentum |
+| [Safe Swiss Cloud](tool:ch-safeswisscloud-pai-api) | CH | über 25 offene Modelle | AVV öffentlich |
 | [MTF Private Cloud AI](tool:ch-mtf-private-cloud-ai) | MTF-RZ | über 15 offene Modelle | von VISCHER bewertet |
 | [Exoscale](tool:ch-exoscale-dedicated-inference) | Zone Genf wählbar | beliebige Hugging-Face-Modelle | eigene, dedizierte Instanz |
 
-**Preisbeispiel Apertus 70B** (CHF pro Million Tokens, Eingabe/Ausgabe): CSCS 0.06/0.40, Phoeniqs 0.62/2.22, Infomaniak 0.78/2.80 ([Keera-Preisliste](https://keera.ch/en/models)). Der Unterschied um den Faktor 10 zeigt, wie jung dieser Markt noch ist.
+**Preisbeispiel Apertus 70B** (CHF pro Million Tokens, Eingabe/Ausgabe): PHOENIQS 0.62/2.22, Infomaniak 0.70/2.50, Safe Swiss Cloud 0.71/2.55. Die Preise der Schweizer Hoster liegen damit nahe beieinander. Das günstige Angebot des Rechenzentrums [CSCS](tool:ch-cscs-apertus) ist bei Keera nicht mehr gelistet.
 
 ### Assistenten und Plattformen für Betriebe
 
 - **Firmen-Chat mit Schweizer Datenhaltung:** [Euria](tool:ch-infomaniak-euria) von Infomaniak (gratis), [Swiss AI Assistant](tool:ch-swisscom-swiss-ai-assistant) von Swisscom (Pauschalpreis), [Sunrise Business AI Assistant](tool:ch-sunrise-business-ai-assistant) (neu seit September 2026, ab CHF 7.90 pro Person und Monat), [SwissGPT](tool:ch-alpineai-swissgpt) von AlpineAI, [Nectos](tool:ch-nectos) sowie PAI Chat, MATE Business und EagleGPT.
+- **Neu im Verzeichnis (Dezember 2026):** [PeakPrivacy](tool:ch-freihandlabor-peakprivacy), [evoya AI](tool:ch-evoya-ai), [aibox](tool:ch-ainow-aibox), [yeos](tool:ch-cellconsult-yeos), [Deeplink](tool:ch-deeplink), [DigLM](tool:ch-dnsolution-diglm) und [ALUMIS](tool:ch-puzzle-alumis). Bei mehreren sind auch US-Modelle wählbar. Dann gilt die Schweizer Datenhaltung nur, wenn Sie diese sperren und den Datenort im Vertrag festhalten.
 - **Mit Vorsicht «Swiss hosted»:** Beim [Swiss AI Desk](tool:ch-kuble-swiss-ai-desk) von Kuble läuft die Plattform in der Schweiz, wählbar sind aber auch ChatGPT, Claude und Gemini. Damit gehen die Anfragen an US-Anbieter.
-- **Router und Baukästen:** [Keera](tool:ch-keera) (Bern) bündelt mehrere Schweizer Hoster und sperrt US-Modelle standardmässig. Der [Swiss AI Hub](tool:ch-bbv-swiss-ai-hub) ist ein Open-Source-Baukasten, [Pilae](tool:ch-pilae) betreibt Open-Source-Werkzeuge als Dienstleistung.
+- **Router und Baukästen:** [Keera](tool:ch-keera) (Bern) bündelt mehrere Schweizer Hoster. Modelle im Ausland bleiben gesperrt, bis Sie sie freigeben. Der [Swiss AI Hub](tool:ch-bbv-swiss-ai-hub) ist ein Open-Source-Baukasten, [Pilae](tool:ch-pilae) betreibt Open-Source-Werkzeuge als Dienstleistung.
 - **KI-Server vor Ort:** [onprem.ai](tool:ch-onprem-ai) liefert Hardware und Software für das eigene Haus.
-- **Branchenlösungen:** [Unique AI](tool:ch-unique-ai) für Banken (Azure-basiert), [DeepJudge](tool:ch-deepjudge) und [Omnilex](tool:ch-omnilex) für Kanzleien, [Supertext](tool:ch-supertext) für Übersetzungen (auch Schweizerdeutsch), [Parashift](tool:ch-parashift) und [Acodis](tool:ch-acodis) zum Auslesen von Dokumenten.
+- **Recht:** [Swisslex ONE](tool:ch-swisslex-one) betreibt offene Modelle auf eigenen Servern in der Schweiz und bindet sich im Vertrag als Hilfsperson an das Berufsgeheimnis. [CASUS](tool:ch-casus), [DeepJudge](tool:ch-deepjudge) und [Omnilex](tool:ch-omnilex) nutzen dagegen US-Clouds.
+- **Gesundheit:** Für Diktat und Berichte gibt es [Haidy](tool:ch-44ai-haidy), [PlaynVoice](tool:ch-playn-playnvoice), [DOCumenter](tool:ch-documenter), [Voicepoint Xenon](tool:ch-voicepoint-xenon) und [Swiss HealthAssist](tool:ch-hin-swiss-healthassist) von HIN. Alle nennen die Schweiz als Datenort. Die Bindung an das Berufsgeheimnis sollten Sie sich schriftlich geben lassen.
+- **Protokolle und Telefon:** [Swiss Transcript](tool:ch-swissmachina-swiss-transcript) und [Meeting Agent](tool:ch-arcon-meeting-agent) schreiben Sitzungen mit, [botts.ai](tool:ch-botts-ai) beantwortet Kundenfragen.
+- **Weitere Branchen:** [Unique AI](tool:ch-unique-ai) für Banken (Azure Region Schweiz), [CMI KI+](tool:ch-cmi-ki-plus) für Verwaltungen, [TreuFlow](tool:ch-connectai-treuflow) für Treuhandbüros (KI läuft in der EU), [Supertext](tool:ch-supertext) für Übersetzungen (auch Schweizerdeutsch), [Parashift](tool:ch-parashift) und [Acodis](tool:ch-acodis) zum Auslesen von Dokumenten.
 
 ### Apertus: das Schweizer Modell
 
-[Apertus](tool:ch-apertus-model) ist ein offenes Sprachmodell von ETH, EPFL und CSCS. Mehrere Schweizer Hoster bieten es an. Laut [SRF](https://www.srf.ch/news/schweizer-ki-sprachmodell-warum-hinkt-apertus-der-kommerziellen-konkurrenz-hinterher) liegt es leistungsmässig noch hinter der kommerziellen Konkurrenz und wird bisher erst vereinzelt produktiv genutzt. Die deutlich grössere Version 2.0 ist für 2027 angekündigt ([swissinfo](https://www.swissinfo.ch/eng/swiss-ai/one-year-on-has-swiss-ai-model-apertus-lived-up-to-the-hype/91984276)).
+[Apertus](tool:ch-apertus-model) ist ein offenes Sprachmodell von ETH, EPFL und CSCS. Mehrere Schweizer Hoster bieten es an. Laut [SRF](https://www.srf.ch/news/schweizer-ki-sprachmodell-warum-hinkt-apertus-der-kommerziellen-konkurrenz-hinterher) liegt es leistungsmässig noch hinter der kommerziellen Konkurrenz und wird bisher erst vereinzelt produktiv genutzt. Die deutlich grössere Version 2.0 ist für das erste Quartal 2027 geplant ([swissinfo](https://www.swissinfo.ch/eng/swiss-ai/one-year-on-has-swiss-ai-model-apertus-lived-up-to-the-hype/91984276)).
 
-**Achtung:** «Apertus» heisst nicht automatisch «in der Schweiz verarbeitet». Über die [Public-AI-Schnittstelle](tool:ch-publicai-apertus) läuft das Modell auf weltweit verteilten Rechnern.
+**Achtung:** «Apertus» heisst nicht automatisch «in der Schweiz verarbeitet». Über die [Public-AI-Schnittstelle](tool:ch-publicai-apertus) läuft das Modell bei einer US-Organisation, ohne Auftragsbearbeitungsvertrag.
 
 ### Weitere Beobachtungen
 
-- **Proton** betreibt seinen KI-Assistenten [Lumo](tool:ch-proton-lumo) bewusst aus Deutschland und Norwegen, nicht aus der Schweiz.
+- **Proton** nennt für seinen KI-Assistenten [Lumo](tool:ch-proton-lumo) heute Server in der Schweiz und in der EU. Eine Beschränkung auf die Schweiz ist nicht dokumentiert. Neu sind [Lumo Code und die Lumo API](tool:ch-proton-lumo-code) für Entwickler.
+- **Eigentümer wechseln:** Nexus übernimmt die Mehrheit an Voicepoint (Dezember 2026). CMI hat im September die Lösung Gemeinde-KI übernommen.
+- **Gratis heisst oft Training:** Auch bei Schweizer Anbietern gilt das Kleingedruckte. [Supertext](tool:ch-supertext) nutzt Texte aus der Gratisversion für das Training, Texte aus bezahlten Abos nicht.
 - **Regulierung:** Die Schweiz hat kein eigenes KI-Gesetz. Es gelten das Datenschutzgesetz (DSG), das Berufs- und das Bankgeheimnis und Branchenregeln wie jene der FINMA. Die Vernehmlassung zu einem Schweizer KI-Gesetz ist laut Bundesrat für Frühling 2027 geplant ([Bundesamt für Justiz](https://www.bj.admin.ch/de/kuenstliche-intelligenz)).
 
 ## Europa: grosse Auswahl, aber den Datenpfad prüfen
@@ -91,28 +96,30 @@ Europa hat eine breite Auswahl an Anbietern, die KI-Modelle in eigenen Rechenzen
 
 | Anbieter | Land | Verarbeitung | Speicherung der Anfragen |
 | --- | --- | --- | --- |
-| [Mistral](tool:eu-mistral-api) | FR | EU, eigene Rechenzentren | 30 Tage, auf Anfrage keine |
+| [Mistral](tool:eu-mistral-api) | FR | EU nur mit der Adresse api.eu.mistral.ai | 30 Tage, auf Antrag keine |
 | [Scaleway](tool:eu-scaleway-genapi) | FR | Paris | grundsätzlich keine |
 | [OVHcloud](tool:eu-ovh-ai-endpoints) | FR | Frankreich | keine |
 | [IONOS](tool:eu-ionos-model-hub) | DE | Deutschland | nur für die Leistung |
 | [STACKIT](tool:eu-stackit-model-serving) | DE | Deutschland | noch offen |
 | [T-Systems](tool:eu-tsystems-aifs) | DE | Deutschland bzw. EU-Cloud | je nach Modell |
-| [Nebius](tool:eu-nebius-token-factory) | NL | Finnland/Frankreich wählbar | Standard teils «global» |
-| [Berget AI](tool:eu-berget-ai), [evroc](tool:eu-evroc) | SE | Schweden/EU | noch offen |
+| [Nebius](tool:eu-nebius-token-factory) | NL | öffentliche Endpunkte «global», EU nur dediziert | im Konto abschaltbar |
+| [Berget AI](tool:eu-berget-ai), [evroc](tool:eu-evroc) | SE | Schweden/EU | keine |
 | [Regolo](tool:eu-regolo) | IT | Italien | keine |
+| [Hetzner](tool:eu-hetzner-inference) (neu) | DE | EU | keine |
+| [TNG TrustedTokens](tool:eu-tng-trustedtokens) (neu) | DE | Raum München | keine |
 
-Für Entwickler gibt es Router mit EU-Beschränkung, zum Beispiel [Cortecs](tool:eu-cortecs) (Sovereign-Modus aktiv einschalten), [EUrouter](tool:eu-eurouter), [Requesty EU](tool:eu-requesty-eu) und [Opper](tool:eu-opper).
+Für Entwickler gibt es Router mit EU-Beschränkung, zum Beispiel [Cortecs](tool:eu-cortecs) (Sovereign-Modus aktiv einschalten), [EUrouter](tool:eu-eurouter), [Requesty EU](tool:eu-requesty-eu) (Protokollierung zuerst abschalten) und [Opper](tool:eu-opper).
 
 ### Chat-Plattformen aus dem deutschsprachigen Raum
 
-Laut einem Vergleich von [WZ-IT](https://wz-it.com/blog/ki-plattformen-vergleich/) haben die meisten dieser Plattformen Microsoft, Google, AWS oder OpenAI als Dienstleister im Hintergrund, zwar über deren EU-Gesellschaften, aber mit US-Konzern. Ohne US-Konzern kommen meist nur die Mistral-Modelle aus. Ausnahmen mit rein deutschen Standardmodellen sind [Alan](tool:eu-alan), [plusKI](tool:eu-pluski) und [WZ-IT](tool:eu-wzit).
+Laut einem Vergleich von [WZ-IT](https://wz-it.com/blog/ki-plattformen-vergleich/) haben die meisten dieser Plattformen Microsoft, Google, AWS oder OpenAI als Dienstleister im Hintergrund, zwar über deren EU-Gesellschaften, aber mit US-Konzern. Ohne US-Konzern kommen meist nur die Mistral-Modelle aus. Ausnahmen mit offenen Modellen in deutschen Rechenzentren sind [Alan](tool:eu-alan) (im Standardmodus), [plusKI](tool:eu-pluski), [WZ-IT](tool:eu-wzit) und [Adacor](tool:eu-adacor-kiworkplace). Die meisten dieser Zusätze regeln nur deutsches Recht. Eine Vereinbarung nach Schweizer Recht (Art. 321 StGB) bieten [Logicc](tool:eu-logicc) und [basebox](tool:eu-basebox) an.
 
 | Plattform | Zusatz für Berufsgeheimnis (§203 DE) | Einstiegspreis netto |
 | --- | --- | --- |
 | [Langdock](tool:eu-langdock) | auf Anfrage | EUR 29 pro Person |
 | [Logicc](tool:eu-logicc) | ab Plan «Secure+» | EUR 49.90 pro Person |
-| [meinGPT](tool:eu-meingpt) | als Zusatzmodul | EUR 20 pro Person plus Modelle |
-| [nele.ai](tool:eu-neleai) | im AVV enthalten | Guthaben ab EUR 10 |
+| [meinGPT](tool:eu-meingpt) | separate Vereinbarung | EUR 29 pro Person |
+| [nele.ai](tool:eu-neleai) | im AVV enthalten, nicht für alle Modelle | nach Verbrauch |
 | [DeutschlandGPT](tool:eu-deutschlandgpt) | im Business-Plan | EUR 24 pro Person |
 | [CompanyGPT](tool:eu-companygpt) | über Microsoft-Zusatz | EUR 14'990 einmalig plus 399 pro Monat |
 | [Alan](tool:eu-alan) | nicht erwähnt | EUR 25 pro Person, mind. 100 |
@@ -122,13 +129,14 @@ Beide Vergleichsquellen ([WZ-IT](https://wz-it.com/blog/ki-plattformen-vergleich
 ### Was sich 2026 verändert hat
 
 - **Cohere und Aleph Alpha fusionieren.** Der Vertrag ist seit September 2026 unterzeichnet, die Genehmigungen stehen noch aus. Ein Aushängeschild der deutschen KI-Souveränität tritt damit künftig als «Cohere» auf, ein kanadisches Unternehmen ([Cohere](https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement)).
-- **Microsoft 365 Copilot und Claude.** Microsoft verarbeitet die Claude-Modelle in Copilot ab Dezember 2026 schrittweise in der EU Data Boundary (inkl. EFTA). Gleichzeitig schaltet Microsoft Claude ab dem 9. Dezember für alle Nutzer ein, wenn die Administration nicht aktiv «No users» wählt ([Microsoft](https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor)).
+- **Microsoft 365 Copilot und Claude.** Seit dem 9. Dezember 2026 laufen Opus 5.5 und Sonnet 5.5 in Copilot in der EU Data Boundary, andere Claude-Modelle nicht. Claude ist seither meist eingeschaltet. Die Administration kann «Models hosted within the EU» wählen oder Claude mit «No users» abschalten ([Microsoft](https://learn.microsoft.com/en-us/microsoft-365/copilot/connect-to-ai-subprocessor)).
 - **ChatGPT Business mit Speicherregion.** Neue Business-Arbeitsbereiche können eine Speicherregion wählen. Die Verarbeitung bleibt aber global, und eine Kopie der Eingaben liegt für die Missbrauchskontrolle in den USA. Europa als Daten- und Verarbeitungsort gibt es weiterhin nur bei [ChatGPT Enterprise](tool:us-openai-chatgpt-enterprise) ([OpenAI](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored)).
-- **Neue europäische Alternativen im Verzeichnis:** [jamie](tool:eu-jamie) für Meeting-Notizen ohne Bot (Daten in Deutschland) und der [Nextcloud Assistant](tool:eu-nextcloud-assistant) für KI auf eigenen Servern.
-- **DeepL arbeitet mit AWS.** Seit Mai/Juni 2026 ist Amazon Web Services Dienstleister von [DeepL](tool:eu-deepl-pro). Eine reine EU-Verarbeitung gibt es nur noch per Vertrag ([heise](https://heise.de/-11297583)). Eine Schweizer Alternative ist [Supertext](tool:ch-supertext).
+- **Neue europäische Alternativen im Verzeichnis:** [jamie](tool:eu-jamie) für Meeting-Notizen ohne Bot (Daten im EWR und in der Schweiz) und der [Nextcloud Assistant](tool:eu-nextcloud-assistant) für KI auf eigenen Servern.
+- **DeepL arbeitet mit AWS.** Seit Mai/Juni 2026 ist Amazon Web Services Dienstleister von [DeepL](tool:eu-deepl-pro). Eine reine EU-Verarbeitung gibt es nur noch mit dem Zusatz «Data Residency» oder mit «DeepL for Sovereign Markets» ([heise](https://heise.de/-11297583)). Eine Schweizer Alternative ist [Supertext](tool:ch-supertext).
 - **AWS European Sovereign Cloud:** Seit Januar 2026 in Brandenburg verfügbar, inklusive [KI-Modellen über Bedrock](tool:eu-aws-esc-bedrock) ([AWS](https://aws.amazon.com/blogs/aws/opening-the-aws-european-sovereign-cloud)).
-- **Mistral** hat seinen Assistenten Le Chat in [Vibe](tool:eu-mistral-vibe) umbenannt und betreibt eigene Rechenzentren bei Paris.
-- **EU AI Act:** Die wesentlichen Pflichten gelten seit dem 2. August 2026. Für Schweizer Firmen mit Kunden in der EU ist das ebenfalls relevant.
+- **Mistral** hat seinen Assistenten Le Chat in [Vibe](tool:eu-mistral-vibe) umbenannt und betreibt eigene Rechenzentren bei Paris. Im Team-Abo ist das Training mit Ihren Daten ab Werk eingeschaltet, also zuerst abschalten.
+- **Sicherheitsvorfälle bei KI-Anbietern:** [Fireworks AI](tool:us-fireworks) meldete im Herbst 2026 zwei Einbrüche, davon war auch [Notion](tool:us-notion-ai) betroffen. Bei [basebox](tool:eu-basebox) gab es im Dezember einen kleineren Vorfall. Fragen Sie nach, welche Dienstleister Ihr Tool im Hintergrund nutzt.
+- **EU AI Act:** Die Hinweispflichten gelten seit dem 2. August 2026. Die Pflichten für Hochrisiko-KI folgen ab dem 2. Dezember 2027. Das betrifft auch Schweizer Firmen mit Kunden in der EU.
 
 ## US-Anbieter: Was in der Schweiz und in Europa möglich ist
 
@@ -136,22 +144,22 @@ Die bekannten US-Modelle lassen sich 2026 mit Verarbeitung in Europa nutzen, abe
 
 | Produkt | Nur Schweiz? | Nur Europa? | Wichtigste Falle |
 | --- | --- | --- | --- |
-| [Azure OpenAI](tool:us-azure-openai) | kaum (aktuelle Modelle selten in der Region Schweiz) | Ja, EU-Datenzone inkl. CH | Websuche über Bing ist nicht vom Datenschutzvertrag gedeckt |
-| [Microsoft 365 Copilot](tool:us-ms-m365-copilot) | Speicherung ja, Verarbeitung angekündigt | bedingt (EU Data Boundary) | Websuche läuft ausserhalb; Claude ab Dezember 2026 schrittweise in der EU Data Boundary |
+| [Azure OpenAI](tool:us-azure-openai) | nur ältere Modelle (bis GPT-5.1) | Ja, EU-Datenzone inkl. CH | Websuche über Bing ist nicht vom Datenschutzvertrag gedeckt |
+| [Microsoft 365 Copilot](tool:us-ms-m365-copilot) | nur Speicherung, wenn «Data Location» aktiv ist | bedingt (EU Data Boundary) | Flex Routing kann Anfragen in die USA schicken; Websuche läuft ausserhalb |
 | [OpenAI API](tool:us-openai-api) | Nein | Ja, mit Projekt-Region Europa | ohne Freigabe 30 Tage Speicherung zur Missbrauchskontrolle |
 | [ChatGPT Enterprise](tool:us-openai-chatgpt-enterprise) | Nein | Ja, seit Januar 2026 | nur für neu eingerichtete Workspaces |
 | [Claude (direkt)](tool:us-anthropic-claude-team-ent) | Nein | Nein | Anthropic kennt nur «USA» und «global» |
-| [Claude über AWS Bedrock](tool:us-bedrock-claude) | nur ältere Modelle in Zürich | Ja, mit EU-Profil | das günstigere «Global»-Profil verlockt |
+| [Claude über AWS Bedrock](tool:us-bedrock-claude) | Nein, in Zürich läuft kein Sprachmodell mehr | Ja, mit EU-Profil | die neusten Modelle gibt es nur «global» |
 | [Claude in Microsoft Foundry](tool:us-azure-foundry-claude) | Nein | Nein | keine EU-Datenzone |
-| [Gemini über Google Cloud](tool:us-google-agent-platform) | Region Zürich, je Modell prüfen | Ja, EU-Multiregion | Standard ist der globale Endpunkt |
+| [Gemini über Google Cloud](tool:us-google-agent-platform) | Nein, in Zürich nur Such-Bausteine | Ja, EU-Multiregion | Standard ist der globale Endpunkt |
 | [Gemini API in AI Studio](tool:us-google-ai-studio) | Nein | Nein | keine Vertraulichkeitszusage |
-| [GitHub Copilot](tool:us-github-copilot) | Nein | Ja, seit April 2026 (inkl. CH) | muss von der Administration eingeschaltet werden |
+| [GitHub Copilot](tool:us-github-copilot) | Nein | Ja, seit April 2026 (inkl. CH) | nur mit GitHub Enterprise Cloud auf GHE.com und eingeschalteter Richtlinie |
 | [Zoom AI Companion](tool:us-zoom-ai-companion) | Nein | Ja, mit «nur Zoom-Modelle» | Standard in Europa nutzt Claude über AWS |
 
 **Drei Muster, die sich durchziehen:**
 
 1. **Weg von Länderregionen.** Neue Modelle erscheinen zuerst «global», dann in Datenzonen wie «EU» und zuletzt, wenn überhaupt, in einzelnen Ländern. Wer nur Schweizer Verarbeitung akzeptiert, bekommt die neuesten Modelle erst spät oder gar nicht.
-2. **Missbrauchskontrolle.** Viele Anbieter speichern Anfragen eine Zeit lang und lassen sie im Verdachtsfall von Mitarbeitenden ansehen. Für Berufsgeheimnisse ist das das zentrale Problem. Bei Azure kann man das bisher nur als direkt betreuter Kunde abschalten ([VISCHER](https://www.vischer.com/de/insights/teil-31-ki-tools-wie-es-um-den-schutz-der-daten-steht-2026)).
+2. **Missbrauchskontrolle.** Viele Anbieter speichern Anfragen eine Zeit lang und lassen sie im Verdachtsfall von Mitarbeitenden ansehen. Für Berufsgeheimnisse ist das das zentrale Problem. Bei Azure kann man das bisher nur als direkt betreuter Kunde abschalten ([VISCHER](https://www.vischer.com/de/insights/teil-31-ki-tools-wie-es-um-den-schutz-der-daten-steht-2026)). Laut [Red Ink](https://redink.ai/setup-and-support/providers/api-providers/) (Dezember 2026) gewährt auch Google die Abschaltung nur noch Grosskunden.
 3. **US CLOUD Act.** Alle US-Konzerne unterstehen ihm, auch mit Rechenzentrum in Europa. Zusicherungen wie die AWS European Sovereign Cloud mindern das Risiko, beseitigen es aber nicht. VISCHER hält die Debatte für teilweise überzeichnet und empfiehlt eine Abwägung im Einzelfall.
 
 **Konsumentenprodukte** wie ChatGPT Free/Plus, Claude Free/Pro, Microsoft Copilot für Privatkunden und die Gemini-Apps sind für Firmendaten durchwegs ungeeignet.
@@ -162,7 +170,8 @@ Neben Chat-Assistenten verbreiten sich in Betrieben vor allem drei Arten von KI-
 
 - **Meeting-Assistenten** nehmen Besprechungen auf, schreiben mit und fassen zusammen. [Fireflies](tool:us-fireflies) verarbeitet alles in den USA und tritt Meetings selbständig bei, auch bei Kunden. [tl;dv](tool:eu-tldv) speichert in der EU, die Zusammenfassung kann aber über US-Modelle laufen. [Zoom AI Companion](tool:us-zoom-ai-companion) lässt sich auf Europa beschränken. In allen Fällen gilt: Teilnehmende vorher informieren und um Einwilligung bitten.
 - **Programmier-Assistenten** wie [GitHub Copilot](tool:us-github-copilot) sehen den ganzen Code, oft samt Zugangsdaten und Kundendaten aus Testsystemen. Nur Business- und Enterprise-Lizenzen schliessen das Training mit Ihren Daten aus.
-- **Bild- und Sprachgeneratoren:** [FLUX von Black Forest Labs](tool:eu-bfl-flux) ist eine europäische Alternative für Bilder (EU-Endpunkt verwenden). [ElevenLabs](tool:us-elevenlabs) bietet eine EU-Datenhaltung für Sprache nur im Enterprise-Vertrag an. Stimmen und Fotos echter Personen nur mit deren Einwilligung verwenden.
+- **Team-Software mit eingebauter KI:** [Notion](tool:us-notion-ai), [Atlassian Rovo](tool:us-atlassian-rovo) und [Slack](tool:us-slack-ai) bringen die KI gleich mit. Atlassian und Slack können Daten in Zürich speichern. Für die KI-Verarbeitung gilt das nicht.
+- **Bild- und Sprachgeneratoren:** [FLUX von Black Forest Labs](tool:eu-bfl-flux) ist eine europäische Alternative für Bilder (EU-Endpunkt verwenden). [ElevenLabs](tool:us-elevenlabs) bietet eine EU-Datenhaltung für Sprache nur im Enterprise-Vertrag an. In den kleineren Plänen ist das Training mit Ihren Inhalten voreingestellt. Stimmen und Fotos echter Personen nur mit deren Einwilligung verwenden.
 
 ## Rechtliche Einordnung: die VISCHER-Tabelle
 
@@ -207,11 +216,12 @@ VISCHER bietet mit [Red Ink](tool:ch-redink) selbst ein Produkt an. Das schmäle
 
 ## Was wir beobachten
 
-- **Microsoft 365:** Bis zum **14. Dezember 2026** sollten Administratoren die Tenant-Einstellung «Data Location» setzen, sonst speichert Microsoft Copilot-Daten EU-weit statt in der Schweiz. Die angekündigte Verarbeitung von Copilot-Anfragen in der Schweiz ist noch nicht bestätigt.
+- **Microsoft 365:** Seit dem **14. Dezember 2026** speichert Microsoft Copilot-Daten nur dann in der Schweiz, wenn die Einstellung «Data Location» eingeschaltet ist. Prüfen Sie das und schalten Sie «Flex Routing» aus. Eine Verarbeitung nur in der Schweiz ist nicht bestätigt.
+- **Cloud-Wechsel:** Die EU hat AWS und Microsoft Azure am 8. Dezember 2026 als «Torwächter» eingestuft ([EU-Kommission](https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act)). Das soll den Wechsel zu anderen Anbietern erleichtern.
 - **Anthropic** hat Rechenzentren in Europa in Aussicht gestellt. Bis zum {{ stand }} ist das öffentlich nicht bestätigt.
-- **Apertus 2.0** befindet sich im Training, die Veröffentlichung ist für 2027 geplant.
-- **Websuche bei Schweizer Assistenten:** Bei Swisscom und Sunrise ist noch offen, über welchen Dienst die Websuche läuft.
-- **Berufsgeheimnis bei Schweizer Hostern:** Ob die Anbieter einen Zusatz nach der VISCHER-Musterklausel unterzeichnen, ist bei den meisten noch offen. Die Antwort auf diese Frage hätte für Kanzleien, Arztpraxen, Treuhänder und Vermögensverwalter den grössten Nutzen.
+- **Apertus 2.0** ist für das erste Quartal 2027 geplant.
+- **Websuche bei Schweizer Assistenten:** Bei Sunrise ist noch offen, über welchen Dienst die Websuche läuft. AlpineAI nutzt Brave aus den USA, nach Freigabe durch die Administration.
+- **Berufsgeheimnis bei Schweizer Hostern:** Ob die Anbieter einen Zusatz nach der VISCHER-Musterklausel unterzeichnen, ist bei den meisten noch offen. AlpineAI hat im November 2026 eine öffentliche Zusatzvereinbarung vorgelegt. Die Antwort auf diese Frage hätte für Kanzleien, Arztpraxen, Treuhänder und Vermögensverwalter den grössten Nutzen.
 
 ## Methodik und Grenzen
 

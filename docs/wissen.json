@@ -1,7 +1,7 @@
 {
  "meta": {
-  "stand": "2026-12-01",
-  "naechste_pruefung": "2027-01-15",
+  "stand": "2026-12-22",
+  "naechste_pruefung": "2027-02-02",
   "hinweis": "Inhalte der Wissens-, Absichern- und Branchenseiten. Einfache Sprache: Sätze mit höchstens 15 Wörtern, Alltagswort zuerst. Quellen-IDs verweisen auf docs/quellen.json, Karten-IDs auf docs/szenario-karten.json."
  },
  "leitsatz": "Sie dürfen mit KI mehr, als Sie denken. Fünf Dinge sollten Sie beachten.",
@@ -431,7 +431,7 @@
    "text": "Das KI-Gesetz der EU tritt in Kraft. Die Pflichten gelten gestaffelt.",
    "spur": "eu",
    "status": "gilt",
-   "quelle": "Q34"
+   "quelle": "Q77"
   },
   {
    "datum": "2024-09-15",
@@ -455,7 +455,7 @@
    "text": "Verbotene KI-Praktiken wie Social Scoring oder Gefühlserkennung am Arbeitsplatz gelten. Firmen müssen das KI-Wissen ihrer Leute fördern.",
    "spur": "eu",
    "status": "gilt",
-   "quelle": "Q34"
+   "quelle": "Q77"
   },
   {
    "datum": "2025-02-12",
@@ -525,7 +525,7 @@
   {
    "datum": "2026-07-27",
    "titel": "EU passt den AI Act an («Digital Omnibus»)",
-   "text": "Fristen für Hochrisiko-KI werden verschoben. Neue Verbote gelten ab 2.12.2026. Erleichterungen für KMU werden ausgeweitet.",
+   "text": "Fristen für Hochrisiko-KI werden verschoben. Neue Verbote gelten seit dem 2. Dezember 2026. Erleichterungen für KMU werden ausgeweitet.",
    "spur": "eu",
    "status": "gilt",
    "quelle": "Q76"
@@ -547,6 +547,14 @@
    "quelle": "Q83"
   },
   {
+   "datum": "2026-09-25",
+   "titel": "Bund plant ein Cybersicherheitsgesetz",
+   "text": "Das VBS soll bis Juni 2027 eine Vorlage ausarbeiten.",
+   "spur": "ch",
+   "status": "in_arbeit",
+   "quelle": "Q122"
+  },
+  {
    "datum": "2026-10-13",
    "titel": "Gericht: Stimme erkennen nur mit Ja",
    "text": "Wer Anrufer an der Stimme erkennt, braucht ein ausdrückliches Ja. Weiterreden gilt nicht als Zustimmung.",
@@ -563,6 +571,14 @@
    "quelle": "Q82"
   },
   {
+   "datum": "2026-10-21",
+   "titel": "EU will die DSGVO vereinfachen",
+   "text": "Die EU-Staaten haben ihre Haltung festgelegt. Das EU-Parlament berät noch. Bis zum Beschluss gilt die heutige DSGVO.",
+   "spur": "eu",
+   "status": "in_arbeit",
+   "quelle": "Q100"
+  },
+  {
    "datum": "2026-10-28",
    "titel": "Bundesrat: Zwischenstand KI-Regulierung",
    "text": "Verbindliche Regeln sollen Transparenz, Datenschutz, Nichtdiskriminierung, Aufsicht und Risikobewertung abdecken. Dazu: Leitfaden für einen KI-Kodex.",
@@ -571,12 +587,53 @@
    "quelle": "Q01"
   },
   {
+   "datum": "2026-11-19",
+   "titel": "Gericht prüft EU-Datenabkommen mit den USA",
+   "text": "Der Europäische Gerichtshof prüft den EU-Rahmen für Daten in die USA. Bis zum Urteil gilt er weiter. Die Schweiz hat einen eigenen, ähnlich aufgebauten Rahmen.",
+   "spur": "eu",
+   "status": "in_arbeit",
+   "quelle": "Q102",
+   "datum_text": "hängig"
+  },
+  {
    "datum": "2026-12-02",
    "titel": "EU: Wasserzeichen und neue Verbote",
-   "text": "Anbieter von KI-Generatoren müssen KI-Inhalte maschinenlesbar markieren, auch bei älteren Systemen. Neu verboten: KI für intime Bilder realer Personen ohne Einwilligung und für Missbrauchsdarstellungen von Kindern.",
+   "text": "KI-Generatoren müssen ihre Inhalte maschinenlesbar markieren. Seit dem 2. Dezember 2026 gilt das auch für ältere Systeme. Neu verboten: KI für intime Bilder realer Personen ohne Einwilligung und für Missbrauchsdarstellungen von Kindern.",
+   "spur": "eu",
+   "status": "gilt",
+   "quelle": "Q76"
+  },
+  {
+   "datum": "2026-12-11",
+   "titel": "KI-Konvention: drei von fünf Ratifikationen",
+   "text": "Albanien hat als dritte Partei ratifiziert, nach der EU und Bosnien und Herzegowina. In Kraft tritt der Vertrag erst nach fünf Ratifikationen.",
+   "spur": "int",
+   "status": "in_arbeit",
+   "quelle": "Q101"
+  },
+  {
+   "datum": "2026-12-11",
+   "titel": "Datenschutzgesetz: Vernehmlassung eröffnet",
+   "text": "Betroffene sollen Entscheide des EDÖB vor Gericht prüfen lassen können. Stellungnahmen sind bis 2. April 2027 möglich. In Kraft treten soll das Anfang 2029. Neue KI-Regeln enthält die Vorlage nicht.",
+   "spur": "ch",
+   "status": "in_arbeit",
+   "quelle": "Q123"
+  },
+  {
+   "datum": "2026-12-21",
+   "titel": "Leitfaden: KI bei Wahlen und Abstimmungen",
+   "text": "Datenschutzbehörden von Bund und Kantonen behandeln neu KI-Assistenten, Agenten und Deepfakes. Wichtig für Parteien, Verbände und Komitees.",
+   "spur": "ch",
+   "status": "gilt",
+   "quelle": "Q124"
+  },
+  {
+   "datum": "2027-01-12",
+   "titel": "EU: Cloud-Wechsel ohne Gebühren",
+   "text": "Cloud-Anbieter dürfen Kunden in der EU keine Gebühren für den Wechsel mehr verlangen. Schweizer Kunden sollten im Vertrag nach derselben Regel fragen.",
    "spur": "eu",
    "status": "kommt",
-   "quelle": "Q76"
+   "quelle": "Q104"
   },
   {
    "datum": "2027-04-01",
@@ -598,7 +655,7 @@
   {
    "datum": "2028-08-02",
    "titel": "EU: Hochrisiko-KI in Produkten",
-   "text": "Pflichten für KI, die in regulierte Produkte wie Maschinen eingebaut ist.",
+   "text": "Pflichten für KI in regulierten Produkten wie Medizinprodukten oder Spielzeug. Für Maschinen kommen die Regeln über die EU-Maschinenverordnung.",
    "spur": "eu",
    "status": "kommt",
    "quelle": "Q76"
@@ -615,7 +672,8 @@
     "Personendaten nur in Tools mit Vertrag (AVV).",
     "Betroffene dürfen verlangen, dass ein Mensch einen automatischen Entscheid prüft.",
     "Ein Datenleck mit hohem Risiko melden Sie dem EDÖB.",
-    "Bussen bis CHF 250'000 gibt es bei Vorsatz. Sie treffen in der Regel die verantwortlichen Personen, die Firma nur ausnahmsweise (bis CHF 50'000)."
+    "Bussen bis CHF 250'000 gibt es bei Vorsatz. Sie treffen in der Regel die verantwortlichen Personen, die Firma nur ausnahmsweise (bis CHF 50'000).",
+    "Der Bundesrat will das Datenschutzgesetz anpassen. Geplant ist das ab 2029, ohne neue KI-Regeln."
    ],
    "recht": [
     {
@@ -655,7 +713,8 @@
     "Q08",
     "Q09",
     "Q12",
-    "Q62"
+    "Q62",
+    "Q123"
    ],
    "karten": [
     "A1",
@@ -673,6 +732,7 @@
     "Prüfen Sie das Zielland auf der Staatenliste.",
     "Fehlt es auf der Liste, braucht es Garantien wie Standardvertragsklauseln.",
     "US-Anbieter: nur Firmen mit Zertifikat nach dem Swiss-U.S. Data Privacy Framework.",
+    "Der Rahmen mit den USA ist politisch umstritten. Vereinbaren Sie zusätzlich Standardvertragsklauseln.",
     "Informieren Sie Betroffene, wenn Daten ins Ausland gehen.",
     "Speicherort und Verarbeitungsort können verschieden sein. Fragen Sie nach beidem."
    ],
@@ -693,7 +753,8 @@
    "quellen": [
     "Q14",
     "Q15",
-    "Q39"
+    "Q39",
+    "Q102"
    ],
    "karten": [
     "A3",
@@ -795,7 +856,9 @@
     "B1",
     "B2",
     "B3",
-    "B6"
+    "B6",
+    "B8",
+    "B9"
    ]
   },
   {
@@ -991,7 +1054,8 @@
     "Q05",
     "Q71",
     "Q41",
-    "Q94"
+    "Q94",
+    "Q121"
    ],
    "karten": [
     "M2",
@@ -1008,18 +1072,23 @@
     "Zahlungen und neue Kontonummern nur mit zweiter Freigabe.",
     "Zurückrufen über die Nummer, die Sie kennen.",
     "Die Regeln gelten auch für die Geschäftsleitung.",
-    "Vorfälle können Sie freiwillig dem BACS melden."
+    "Vorfälle können Sie freiwillig dem BACS melden.",
+    "Angreifer nutzen jetzt KI-Agenten. Sie finden Lücken schneller.",
+    "Kritische Updates sofort einspielen, spätestens nach 24 Stunden. Das gilt für alles, was am Internet hängt."
    ],
    "recht": [],
    "quellen": [
     "Q26",
     "Q73",
-    "Q74"
+    "Q74",
+    "Q125"
    ],
    "karten": [
     "F1",
     "F2",
-    "A11"
+    "A11",
+    "F3",
+    "F4"
    ]
   }
  ],
@@ -1030,7 +1099,7 @@
     "id": "produkt",
     "frage": "Verkaufen Sie ein eigenes KI-Produkt in der EU oder stellen Sie es dort bereit?",
     "hilfe": "Zum Beispiel eine Software oder Maschine mit KI-Funktion.",
-    "ja": "Sie sind «Anbieter» nach dem AI Act. Bestimmen Sie die Risikostufe Ihres Produkts. Hinweispflichten gelten seit August 2026, Pflichten für Hochrisiko-KI ab Dezember 2027 bzw. August 2028.",
+    "ja": "Sie sind «Anbieter» nach dem AI Act. Bestimmen Sie die Risikostufe Ihres Produkts. Hinweispflichten gelten seit August 2026. Pflichten für Hochrisiko-KI folgen ab Dezember 2027 und August 2028. Für Maschinen kommen die KI-Regeln über die EU-Maschinenverordnung.",
     "karten": [
      "P1"
     ]
@@ -1070,8 +1139,8 @@
    {
     "stufe": "Verboten",
     "ton": "rot",
-    "beispiele": "Social Scoring; Gefühle erkennen am Arbeitsplatz oder in der Schule; ab 2.12.2026 auch KI für intime Bilder ohne Einwilligung",
-    "folge": "Nicht erlaubt (seit 2.2.2025)"
+    "beispiele": "Social Scoring; Gefühle erkennen am Arbeitsplatz oder in der Schule; KI für intime Bilder ohne Einwilligung",
+    "folge": "Nicht erlaubt (seit 2.2.2025, intime Bilder seit 2.12.2026)"
    },
    {
     "stufe": "Hohes Risiko",
@@ -1094,7 +1163,7 @@
   ],
   "zusatz": [
    "KI-Kompetenz (Art. 4): Anbieter und Betreiber fördern das KI-Wissen ihrer Leute. Ein bestimmtes Niveau oder ein Zertifikat verlangt das Gesetz nicht. Die EU hat die Pflicht 2026 gelockert, aber nicht gestrichen.",
-   "Erleichterungen für KMU wurden auf «kleine Mid-Caps» ausgeweitet, etwa einfachere Pflichten und tiefere Bussen.",
+   "Viele Erleichterungen für KMU gelten neu auch für etwas grössere Firmen («kleine Mid-Caps»). Dazu gehören einfachere Unterlagen und meist tiefere Bussen. Bei verbotenen Praktiken gibt es diese tieferen Bussen nur für KMU.",
    "Bussen: bis 35 Mio. Euro oder 7 % des weltweiten Umsatzes bei verbotenen Praktiken, bis 15 Mio. Euro oder 3 % bei anderen Pflichten. Es gilt der höhere Betrag, für KMU der tiefere."
   ],
   "quellen": [
@@ -1105,7 +1174,9 @@
    "Q33",
    "Q30",
    "Q76",
-   "Q78"
+   "Q78",
+   "Q77",
+   "Q99"
   ]
  },
  "mythen": [
@@ -1149,9 +1220,10 @@
   },
   {
    "mythos": "Die EU hat die Fristen verschoben, also müssen wir nichts tun.",
-   "fakt": "Verschoben wurden die Pflichten für Hochrisiko-KI. Die Hinweispflichten gelten seit dem 2. August 2026.",
+   "fakt": "Verschoben wurden nur die Pflichten für Hochrisiko-KI. Die Hinweispflichten gelten seit dem 2. August 2026. Seit dem 2. Dezember 2026 gelten zudem neue Verbote.",
    "quellen": [
-    "Q32"
+    "Q76",
+    "Q77"
    ]
   },
   {
@@ -1213,6 +1285,36 @@
    "quellen": [
     "Q85"
    ]
+  },
+  {
+   "mythos": "Die KI kennt das Schweizer Recht, also stimmt die Antwort.",
+   "fakt": "Die KI klingt auch sicher, wenn sie falsch liegt. Das Bundesgericht trat 2026 auf eine KI-Beschwerde gar nicht ein. Lesen Sie den Artikel im Gesetz nach.",
+   "quellen": [
+    "Q108",
+    "Q109"
+   ]
+  },
+  {
+   "mythos": "Im Chat steht der Name der Chefin, also ist sie es.",
+   "fakt": "Einen Namen kann jeder eintippen. Betrüger schrieben im Dezember 2026 über Microsoft Teams an Finanzabteilungen. Rufen Sie zurück.",
+   "quellen": [
+    "Q114"
+   ]
+  },
+  {
+   "mythos": "Ich lade nichts hoch, also sieht die KI keine Firmendaten.",
+   "fakt": "Ist Ihr Postfach oder Laufwerk verbunden, liest die KI dort mit. Prüfen Sie, welche Verbindungen eingeschaltet sind.",
+   "quellen": [
+    "Q105",
+    "Q106"
+   ]
+  },
+  {
+   "mythos": "Ein KI-Beleg ist nur ein Bild, das ist keine Fälschung.",
+   "fakt": "Auch Bilder und Dateien können Urkunden sein. Auf Urkundenfälschung stehen bis zu fünf Jahre Freiheitsstrafe.",
+   "quellen": [
+    "Q63"
+   ]
   }
  ],
  "zahlen": {
@@ -1240,6 +1342,18 @@
     "text": "Meldungen zu CEO-Betrug beim BACS (Vorjahr: 719)",
     "quelle": "Q26",
     "basis": "BACS, Meldungen 2025, publiziert 27.1.2026"
+   },
+   {
+    "wert": "81 %",
+    "text": "der KMU erwarten, dass KI die Cyberbedrohung verschärft",
+    "quelle": "Q126",
+    "basis": "Mobiliar/digitalswitzerland, 507 KMU, Juni/Juli 2026"
+   },
+   {
+    "wert": "58 %",
+    "text": "der KMU haben noch nie geprüft, was KI über sie sagt",
+    "quelle": "Q84",
+    "basis": "localsearch/HSLU, 504 KMU, Mai 2026"
    }
   ],
   "grafiken": [
@@ -1655,7 +1769,7 @@
   },
   {
    "begriff": "Hochrisiko-KI",
-   "kurz": "Kategorie des EU AI Act, etwa für Personalauswahl, Kreditscoring oder Bildung. Pflichten gelten ab 2.12.2027, für KI in Produkten wie Maschinen ab 2.8.2028.",
+   "kurz": "Kategorie des EU AI Act, etwa für Personalauswahl, Kreditscoring oder Bildung. Die Pflichten gelten ab 2.12.2027. Für KI in Produkten wie Medizinprodukten gelten sie ab 2.8.2028. Für Maschinen gilt ein eigener Weg über die Maschinenverordnung.",
    "muster": [
     "Hochrisiko-KI",
     "Hochrisiko"
@@ -1763,6 +1877,41 @@
     "KI-Browser"
    ],
    "quelle": "Q87"
+  },
+  {
+   "begriff": "Konnektor",
+   "kurz": "Verbindung zwischen einer KI und einem anderen Dienst, etwa Mail, Kalender oder Laufwerk. Heisst je nach Anbieter auch App oder Plugin.",
+   "muster": [
+    "Konnektoren",
+    "Konnektor"
+   ],
+   "quelle": "Q107"
+  },
+  {
+   "begriff": "Massenentlassung",
+   "kurz": "Viele Kündigungen innert 30 Tagen aus Gründen, die nicht an der Person liegen. Ab 10 Personen in Betrieben mit 21 bis 99 Mitarbeitenden.",
+   "muster": [
+    "Massenentlassungen",
+    "Massenentlassung"
+   ],
+   "quelle": "Q59d"
+  },
+  {
+   "begriff": "Zeugniscode",
+   "kurz": "Satz im Arbeitszeugnis, der nett klingt, aber für Eingeweihte etwas Schlechtes bedeutet. Unzulässig.",
+   "muster": [
+    "Zeugniscodes",
+    "Zeugniscode"
+   ],
+   "quelle": "Q111"
+  },
+  {
+   "begriff": "Device-Code-Phishing",
+   "kurz": "Betrüger bringen Sie dazu, auf der echten Microsoft-Seite einen Code einzugeben. Damit melden sie ihr eigenes Gerät an Ihrem Konto an.",
+   "muster": [
+    "Device-Code-Phishing"
+   ],
+   "quelle": "Q127"
   }
  ],
  "anlaufstellen": {
@@ -1853,7 +2002,7 @@
   {
    "id": "ceo-betrug",
    "titel": "Verdächtige Zahlungsaufforderung",
-   "lage": "Ein Anruf, eine Mail oder eine WhatsApp-Nachricht «vom Chef» verlangt eine dringende Zahlung oder eine neue Kontonummer. Oder ein Lieferant meldet per Mail eine neue IBAN.",
+   "lage": "Ein Anruf, eine Mail oder ein Chat «vom Chef» verlangt eine dringende Zahlung. Das kann auch über WhatsApp oder Microsoft Teams kommen. Oder ein Lieferant meldet per Mail eine neue IBAN.",
    "karte": "F1",
    "schritte": [
     "Nicht zahlen und nichts bestätigen.",
@@ -1869,7 +2018,8 @@
    "quellen": [
     "Q26",
     "Q73",
-    "Q90"
+    "Q90",
+    "Q114"
    ]
   },
   {
@@ -1881,9 +2031,11 @@
     "Ihren IT-Dienstleister sofort informieren.",
     "War ein KI-Agent oder KI-Browser beteiligt? Stoppen Sie ihn und entziehen Sie ihm alle Zugänge.",
     "Betroffene Passwörter ändern, wenn möglich von einem anderen Gerät aus.",
+    "Alle aktiven Sitzungen beenden und fremde Zugriffe widerrufen. Ein neues Passwort allein genügt nicht immer.",
     "Bei Erpressung oder Betrug: Polizei verständigen.",
     "Den Vorfall dem BACS melden. Sie erhalten eine erste Einschätzung.",
-    "Sind Personendaten betroffen: prüfen, ob Sie dem EDÖB melden müssen."
+    "Sind Personendaten betroffen: prüfen, ob Sie dem EDÖB melden müssen.",
+    "Danach wachsam bleiben und Kontakte warnen. Betrüger nutzen gestohlene Daten für neue Mails."
    ],
    "kontakte": [
     "BACS-Meldeportal",
@@ -1894,7 +2046,54 @@
     "Q73",
     "Q74",
     "Q62",
-    "Q86"
+    "Q86",
+    "Q127",
+    "Q125"
+   ]
+  },
+  {
+   "id": "namensmissbrauch",
+   "titel": "Betrüger treten in Ihrem Namen auf",
+   "lage": "Jemand kopiert Ihre Website, betreibt einen falschen Shop oder schreibt Ihre Kunden an, etwa wegen einer Reservation.",
+   "karte": "",
+   "schritte": [
+    "Beweise sichern: Bildschirmfotos, Adresse der Website, Absender, Datum.",
+    "Kunden warnen: auf der Website, im Laden und am Telefon.",
+    "Prüfen, ob Kundendaten abgeflossen sind, auch beim Anbieter Ihres Buchungssystems.",
+    "Die falsche Seite beim BACS melden und bei der Polizei Anzeige erstatten.",
+    "Sind Personendaten abgeflossen: prüfen, ob Sie dem EDÖB melden müssen."
+   ],
+   "kontakte": [
+    "BACS-Meldeportal",
+    "Polizei",
+    "EDÖB"
+   ],
+   "quellen": [
+    "Q128",
+    "Q129",
+    "Q73",
+    "Q62"
+   ]
+  },
+  {
+   "id": "ki-abo-phishing",
+   "titel": "Zahlkarte auf falscher KI-Seite eingegeben",
+   "lage": "Eine Mail meldet, die Zahlung für Claude, ChatGPT oder ein anderes KI-Abo sei gescheitert. Sie haben auf den Link geklickt und Kartendaten eingegeben.",
+   "karte": "",
+   "schritte": [
+    "Sofort die Bank oder Kartenfirma anrufen und die Karte sperren lassen.",
+    "Haben Sie auch ein Passwort eingegeben? Ändern Sie es auf der echten Seite.",
+    "Den Stand des Abos nur direkt in der App oder auf der offiziellen Website prüfen.",
+    "Das Team warnen und den Vorfall dem BACS melden.",
+    "Bei der Polizei Anzeige erstatten."
+   ],
+   "kontakte": [
+    "Polizei",
+    "BACS-Meldeportal"
+   ],
+   "quellen": [
+    "Q130",
+    "Q73"
    ]
   }
  ],
@@ -2130,9 +2329,10 @@
    "titel": "Aushang gegen CEO-Betrug (Buchhaltung)",
    "wozu": "Zum Ausdrucken für alle, die Zahlungen auslösen.",
    "art": "text",
-   "text": "1. Keine Zahlung und keine neue IBAN ohne zweite Freigabe.\n2. Bei Zahlungsaufträgen per Mail, WhatsApp oder Telefon: Rückruf über die\n   uns bekannte Nummer, nie über die Nummer in der Nachricht.\n3. Diese Regeln gelten auch, wenn «der Chef» persönlich anruft.\n4. Druck und Geheimhaltung sind Warnsignale.\n5. Verdacht? Melden an [intern] und an das BACS.",
+   "text": "1. Keine Zahlung und keine neue IBAN ohne zweite Freigabe.\n2. Bei Zahlungsaufträgen per Mail, WhatsApp, Teams oder Telefon: Rückruf über die\n   uns bekannte Nummer, nie über die Nummer in der Nachricht.\n3. Diese Regeln gelten auch, wenn «der Chef» persönlich anruft.\n4. Druck und Geheimhaltung sind Warnsignale.\n5. Verdacht? Melden an [intern] und an das BACS.",
    "basis": [
-    "Q26"
+    "Q26",
+    "Q114"
    ]
   }
  ],
@@ -2804,7 +3004,7 @@
    "berater": "personendaten",
    "hinweise": [
     {
-     "text": "KI in Maschinen für den EU-Markt: Hochrisiko-Pflichten ab August 2028.",
+     "text": "KI in Maschinen für die EU: Die Regeln kommen über die Maschinenverordnung. Sie sollen spätestens ab August 2028 gelten.",
      "quellen": [
       "Q29",
       "Q32"
@@ -2866,6 +3066,10 @@
  },
  "neuigkeiten": [
   {
+   "datum": "2026-12-22",
+   "text": "Grosse Aktualisierung: 28 neue Tools, davon 20 aus der Schweiz, und sechs neue Fragen, etwa zu Arbeitszeugnis und verlorenen Belegen. Fast alle Tools sind neu geprüft. Neu sind auch Warnungen vor Betrug über Teams."
+  },
+  {
    "datum": "2026-12-03",
    "text": "Bankgeheimnis ergänzt: Der Daten-Helfer, die Branchenseite Finanz und zwei neue Fragen erklären, was für Banken, Vermögensverwalter und Wertpapierhäuser gilt."
   },
@@ -2880,10 +3084,6 @@
   {
    "datum": "2026-11-30",
    "text": "Sechs neue grüne Fragen: Dinge, die Sie ohne Weiteres dürfen, etwa Ideen sammeln oder öffentliche Texte übersetzen."
-  },
-  {
-   "datum": "2026-11-06",
-   "text": "KI-Verzeichnis aktualisiert; Berater in drei Fragen."
   }
  ]
 }

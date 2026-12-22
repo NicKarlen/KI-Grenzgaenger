@@ -94,7 +94,7 @@ AMPEL_SATZ = {
 
 # ---------------------------------------------------------------------------
 # Leistung (Qualität der verfügbaren KI-Modelle) – grobe Stufen, je nach Datenort
-# Orientierung: Artificial Analysis Intelligence Index v5, Stand November 2026
+# Orientierung: Artificial Analysis Intelligence Index v5.1, Stand Dezember 2026
 # ---------------------------------------------------------------------------
 
 LEISTUNG = {
@@ -174,6 +174,7 @@ KATEGORIEN = {
     "Bild-/Mediengenerierung": ("Bilder & Medien erzeugen", "image", "Erzeugt Bilder, Grafiken oder Videos aus einer Textbeschreibung."),
     "Coding-Assistent": ("Programmier-Assistent", "code", "Hilft Entwicklern beim Schreiben, Prüfen und Erklären von Programmcode."),
     "Vertikal: Legal": ("Branchenlösung Recht", "brief", "KI speziell für Kanzleien und Rechtsabteilungen."),
+    "Vertikal: Gesundheit": ("Branchenlösung Gesundheit", "mic", "KI speziell für Arztpraxen, Spitäler und Therapie, z.B. für Diktate und Berichte."),
     "Vertikal: Finanz": ("Branchenlösung Finanz", "brief", "KI speziell für Banken, Vermögensverwalter und Versicherer."),
     "GPU/Infrastruktur": ("GPU-Server", "server", "Rechenleistung, um KI-Modelle selbst zu betreiben."),
     "On-Prem-Appliance": ("KI-Server vor Ort", "server", "Fertige Hardware mit KI-Software für Ihr eigenes Rechenzentrum."),
@@ -191,8 +192,8 @@ GRUPPEN = [
      "kategorien": ["Chat-Assistent", "Office-Add-in"]},
     {"id": "plattform", "label": "KI-Plattformen fürs Unternehmen", "hilfe": "Chat, Wissensdatenbank und Assistenten", "icon": "layers",
      "kategorien": ["Enterprise-KI-Plattform", "RAG-/Wissensplattform"]},
-    {"id": "branche", "label": "Branchenlösungen", "hilfe": "Recht und Finanz", "icon": "brief",
-     "kategorien": ["Vertikal: Legal", "Vertikal: Finanz"]},
+    {"id": "branche", "label": "Branchenlösungen", "hilfe": "Recht, Gesundheit und Finanz", "icon": "brief",
+     "kategorien": ["Vertikal: Legal", "Vertikal: Gesundheit", "Vertikal: Finanz"]},
     {"id": "spezial", "label": "Übersetzen, Meetings, Medien", "hilfe": "Spezialisierte Werkzeuge", "icon": "tool",
      "kategorien": ["Übersetzung", "Transkription/Sprache", "Meeting-Assistent", "Dokumentenverarbeitung (IDP)",
                     "Bild-/Mediengenerierung"]},
@@ -246,7 +247,7 @@ HAUPT_FUNKTION = {
     "Chat-Assistent": "chat", "Enterprise-KI-Plattform": "chat", "Inferenz-API": "api", "LLM-Gateway": "router",
     "Vektordatenbank (RAG)": "vektor", "Embeddings/Reranking": "embed", "Übersetzung": "uebers",
     "Transkription/Sprache": "sprache", "Dokumentenverarbeitung (IDP)": "ocr", "GPU/Infrastruktur": "gpu",
-    "On-Prem-Appliance": "onprem", "RAG-/Wissensplattform": "wissen",
+    "On-Prem-Appliance": "onprem", "RAG-/Wissensplattform": "wissen", "Vertikal: Gesundheit": "sprache",
     "Meeting-Assistent": "meeting", "Bild-/Mediengenerierung": "medien", "Coding-Assistent": "code",
 }
 
